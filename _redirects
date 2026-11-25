@@ -19,6 +19,9 @@
 #   /iapc — Irish Association for Palliative Care newsletter item (agreed 18 Nov 2026)
 /iapc  /index.html  200
 /IAPC  /iapc  301!
+#   /abcd — Association of British Clinical Diabetologists newsletter item (agreed 25 Nov 2026)
+/abcd  /index.html  200
+/ABCD  /abcd  301!
 
 # Netlify Functions exposed under /api/ (used by digest unsubscribe links)
 /api/*    /.netlify/functions/:splat  200
