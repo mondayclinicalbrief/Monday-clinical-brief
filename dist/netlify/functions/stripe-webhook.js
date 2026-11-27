@@ -46,6 +46,9 @@ const EXTRA_SPECIALTY_GBP = 5;     // each additional specialty
 //   ABCD  — duration: FOREVER (the discounted rate recurs). Association of
 //           British Clinical Diabetologists, agreed 25 Nov 2026 (an item in its
 //           members' newsletter). Coupon ID "ABCD", name "ABCD Member Rate".
+//   ABN   — duration: FOREVER (the discounted rate recurs). Association of
+//           British Neurologists, agreed 27 Nov 2026 (an item in its monthly
+//           members' e-news). Coupon ID "ABN", name "ABN Member Rate".
 //   DELEGATE — duration: FOREVER (the discounted rate recurs)
 // Every code here must also be in COUPON_MATCH_ORDER below. The other arrays
 // alone are dead code: couponKind never gets set, so the welcome email quotes the
@@ -61,8 +64,8 @@ const EXTRA_SPECIALTY_GBP = 5;     // each additional specialty
 // "DELEGATE" (its first test welcome quoted £20), so COUPON_ALIASES maps that
 // ID to DELEGATE. Later conferences' promotion codes go on the PCC27 coupon.
 const MEMBER_RATE_DISCOUNT_GBP = 5;
-const MEMBER_RATE_COUPONS = ["ABUHB", "APM", "NASGP", "SAM", "MDDUS", "AWPCC", "IAPC", "ABCD", "DELEGATE"];
-const RECURRING_MEMBER_RATES = ["APM", "NASGP", "SAM", "MDDUS", "AWPCC", "IAPC", "ABCD", "DELEGATE"];
+const MEMBER_RATE_COUPONS = ["ABUHB", "APM", "NASGP", "SAM", "MDDUS", "AWPCC", "IAPC", "ABCD", "ABN", "DELEGATE"];
+const RECURRING_MEMBER_RATES = ["APM", "NASGP", "SAM", "MDDUS", "AWPCC", "IAPC", "ABCD", "ABN", "DELEGATE"];
 
 // Substring match, first hit wins, so the order matters. Keep DELEGATE LAST:
 // "delegate" is an ordinary word an earlier coupon's name may contain (AWPCC's
@@ -70,8 +73,9 @@ const RECURRING_MEMBER_RATES = ["APM", "NASGP", "SAM", "MDDUS", "AWPCC", "IAPC",
 // An alias is a coupon ID matched like any code but reported as another kind.
 // "PCC27" is safe as a substring: it is not inside "AWPCC", nor AWPCC inside it.
 // "ABCD" contains no earlier code and no earlier code contains it.
+// "ABN" likewise: no earlier code is inside it, and it is inside none of them.
 const COUPON_ALIASES = { PCC27: "DELEGATE" };
-const COUPON_MATCH_ORDER = ["FAF2026", "ABUHB", "APM", "NASGP", "SAM", "MDDUS", "AWPCC", "IAPC", "ABCD", "PCC27", "DELEGATE"];
+const COUPON_MATCH_ORDER = ["FAF2026", "ABUHB", "APM", "NASGP", "SAM", "MDDUS", "AWPCC", "IAPC", "ABCD", "ABN", "PCC27", "DELEGATE"];
 
 function matchCouponKind(strings) {
   const norm = strings.map(s => String(s).toUpperCase());
@@ -91,6 +95,7 @@ const MEMBER_RATE_LABELS = {
   AWPCC: "All Wales Palliative Care Conference delegate rate",
   IAPC: "IAPC member rate",
   ABCD: "ABCD member rate",
+  ABN: "ABN member rate",
   DELEGATE: "conference delegate rate",
 };
 const SUPPORT_EMAIL = "info@mondayclinicalbrief.co.uk";
@@ -590,7 +595,7 @@ exports.handler = async (event) => {
   // £15 to someone buying two specialties would understate what they actually pay.
   const listTotalGbp = PRIMARY_PRICE_GBP + Math.max(0, specialtySlugs.length - 1) * EXTRA_SPECIALTY_GBP;
   let price = `£${listTotalGbp}`;
-  let couponKind = null; // "FAF2026" | "ABUHB" | "APM" | "NASGP" | "SAM" | "MDDUS" | "AWPCC" | "IAPC" | "ABCD" | "DELEGATE" — drives the priceLine wording below
+  let couponKind = null; // "FAF2026" | "ABUHB" | "APM" | "NASGP" | "SAM" | "MDDUS" | "AWPCC" | "IAPC" | "ABCD" | "ABN" | "DELEGATE" — drives the priceLine wording below
   try {
     // Coupon IDs and names are kept apart: IDs are matched first, names only if
     // no ID matches (a coupon Stripe gave a random ID, like IAPC's).
