@@ -4,7 +4,7 @@ seoTitle: "OpenEvidence Alternative UK: What to Use Now It's Gone"
 metaDescription: "OpenEvidence withdrew from the UK in April 2026 and has not returned. What UK doctors actually use instead — and what none of the replacements do."
 description: "OpenEvidence is gone from the UK. Here's what actually fills the gap — and why staying current with the literature is a different problem from clinical Q&A."
 date: 2026-05-03
-updated: 2026-11-03
+updated: 2026-12-01
 cluster: "Medical Journal Digest"
 schemaType: "MedicalWebPage"
 pillar: false
@@ -70,12 +70,13 @@ When OpenEvidence withdrew in April, the field of UK-usable replacements was thi
 | **Heidi Evidence** | Citation-backed clinical answers, BMJ/NICE-partnered | *Evidence* restricted to out-of-session use (UK/EU); *Scribe* available | Free tier + paid |
 | **Praxis Medicine** | Clinical AI search, NICE/CKS/NHS Digital-grounded | Newly launched (Apr 2026); individual access still settling | Not yet public |
 | **Vera Health** | Evidence answers + calculators; claims 300,000+ clinician users; ACEP clinical-policy integration; Deep Research Mode (Aug 2026) generates systematic-review-style reports across ~60 million papers | Available — no geographic restrictions; expanding in Europe (Italy, July 2026); UK guideline localisation still unclear | Free for verified clinicians |
+| **DR. INFO** | Cited answers built from guidelines and literature retrieved for each question; includes a scribe | Says it is available in the UK on the web and iPhone app (its UK page, updated 11 Nov 2026); EU-hosted; no UK regulatory status stated | Free tier + paid plans |
 | **Medscape AI** | Generative clinical reference for Medscape members; specialty-personalised, source-traced; AI Search added August 2026, US-first | Available — but no UK regulatory status: not UKCA-marked, not MHRA-registered, not DTAC-assessed | Free (ad-funded parent) |
 | **ClinicalKey AI** | Elsevier AI clinical Q&A, full-text books + journals, citation-backed | Available in UK — individual + institutional | Paid individual; free 14-day trial |
 | **UpToDate** | Point-of-care reference; Pro Plus / Expert AI is its Q&A layer | Standard available (often via NHS trust); AI Q&A layer not for UK individuals | ~£440/yr individual, or via trust |
-| **The Monday Clinical Brief** | Weekly literature digest, 31 specialties | Available now | £20/yr |
+| **The Monday Clinical Brief** | Weekly literature digest, 31 specialties | Available now | £20/yr for one specialty; £5 per extra |
 
-The query tools above — iatroX, Heidi Evidence, Praxis, Vera, Medscape AI, ClinicalKey AI and UpToDate — help you ask a question. None of them keep you current. That is a different job, and it is the one MCB does. Think of the digest as the reading layer none of these replace: it tells you what changed this week, so you know what to ask the query tool about in the first place.
+The query tools above — iatroX, Heidi Evidence, Praxis, Vera, DR. INFO, Medscape AI, ClinicalKey AI and UpToDate — help you ask a question. None of them keep you current. That is a different job, and it is the one MCB does. Think of the digest as the reading layer none of these replace: it tells you what changed this week, so you know what to ask the query tool about in the first place.
 
 One loop worth closing: Heidi Evidence now publishes its own "OpenEvidence alternative" comparison — while its own answer feature is restricted to out-of-session use for UK and EU clinicians, and excluded entirely on NHS UK accounts. So a UK doctor who follows that recommendation lands on a tool that cannot see the patient in front of them — or, on an NHS email address, cannot be used at all. We have put the two side by side in [Heidi Evidence vs OpenEvidence](/blog/medical-journal-digest/heidi-evidence-vs-openevidence-uk/), which sets out what each one actually allows a UK account to do. If that is you, the usable options above (and a weekly digest for the reading) are the practical answer.
 

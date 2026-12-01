@@ -4,7 +4,7 @@ seoTitle: "Best Medical Journal Digests for UK Doctors (2026)"
 metaDescription: "Compare the best medical journal digests for UK doctors on coverage, CPD and price — the top 5 journals across 31 specialties from £20/year."
 description: "A head-to-head comparison of journal digest services available to UK doctors — features, pricing, CPD integration, and specialty coverage."
 date: 2026-04-14
-updated: 2026-11-16
+updated: 2026-12-01
 cluster: "Medical Journal Digest"
 schemaType: "MedicalWebPage"
 pillar: false
@@ -12,7 +12,7 @@ faqs:
   - question: "What is the best medical journal digest service for UK doctors?"
     answer: "There is no single best service for everyone. For passive, UK-focused weekly reading, The Monday Clinical Brief suits most clinicians. For a searchable reference tool, UpToDate and BMJ Best Practice lead. For free, tightly filtered evidence alerts, Evidence Alerts works well. The right choice depends on whether you want to stay current or look things up, and on your budget."
   - question: "Are there any free medical journal digest services?"
-    answer: "Yes. MediSum is a free weekly email digest for seven specialties, Evidence Alerts is a free, quality-filtered alerting service, and The Monday Clinical Brief offers a free four-week trial, which you can cancel any time before it renews. Many NHS clinicians also reach UpToDate and BMJ Best Practice at no personal cost through an NHS trust or institutional subscription."
+    answer: "Yes. MediSum is a free weekly email digest, open now in eleven specialties, Evidence Alerts is a free, quality-filtered alerting service, and The Monday Clinical Brief offers a free four-week trial, which you can cancel any time before it renews. Many NHS clinicians also reach UpToDate and BMJ Best Practice at no personal cost through an NHS trust or institutional subscription."
   - question: "Is Medscape AI a free alternative to a paid journal digest?"
     answer: "Not really — it solves a different problem. Medscape AI is free to Medscape members and answers clinical questions you put to it, but it does not push you what is new in your specialty, so it cannot do a digest's job. It also holds no UK regulatory status: it is not UKCA-marked, not MHRA-registered, and has not been assessed against DTAC, and its parent WebMD is advertising-funded. If your problem is keeping up rather than looking up, a digest is the tool that fits — Evidence Alerts is free, and The Monday Clinical Brief offers a free four-week trial."
   - question: "Which journal digest services count towards CPD or revalidation?"
@@ -237,11 +237,11 @@ One caveat before the detail. MediSummary's marketing describes the digest as we
 
 ### MediSum
 
-**What is it?** A free weekly email digest for clinicians in seven specialties: orthopaedic surgery, neurosurgery, cardiology, neurology, oncology, gastroenterology, and obstetrics and gynaecology. Every Monday it emails new PubMed studies chosen for the subspecialties and topics you pick — four a week by default, anywhere from two to sixteen — each with a two- to three-sentence summary and a link to its PubMed record. It is the closest thing to a free version of the format this page is about, which is why we have included it.
+**What is it?** A free weekly email digest for clinicians, open now in eleven specialties: orthopaedic surgery, neurosurgery, cardiology, neurology, oncology, gastroenterology, obstetrics and gynaecology, urology, ophthalmology, ENT, and physical medicine and rehabilitation. Clinicians in 29 other specialties can join a waitlist. Every Monday it emails new PubMed studies chosen for the subspecialties and topics you pick — four a week by default, anywhere from two to sixteen — each with a two- to three-sentence summary and a link to its PubMed record. It is the closest thing to a free version of the format this page is about, which is why we have included it.
 
 The summaries are written by AI from each study's PubMed abstract. MediSum says not every summary is reviewed by a clinician before it is sent, and that in October 2026 two physicians checked 100 randomly selected summaries against the abstracts and found no factual errors. It says it is read by more than 1,500 physicians.
 
-Its pages do not say how it is funded. Its "For industry" page offers companies a quarterly brief on the new evidence in their product category, "priced for a brand team's quarterly budget", and its terms describe optional industry-partner and physician-data partner programmes. It says companies "do not choose the studies or the wording", and that sponsored content never changes which research a reader receives and is always labelled.
+Its pages do not say how it is funded. Its "For industry" page offers companies a quarterly brief on the new evidence in their product category, "priced for a brand team's quarterly budget". The same page offers societies and publishers the free digest for their members, which it calls "member distribution". Its terms describe optional industry-partner and physician-data partner programmes. It says companies "do not choose the studies or the wording", and that sponsored content never changes which research a reader receives and is always labelled.
 
 **Strengths:**
 - Free, with no subscription
@@ -250,7 +250,7 @@ Its pages do not say how it is funded. Its "For industry" page offers companies 
 - A public sample issue, so you can judge it before signing up
 
 **Limitations:**
-- Seven specialties only — no general practice, general medicine, palliative care, psychiatry or paediatrics, for example
+- Eleven specialties so far — general practice, general medicine, psychiatry and paediatrics are on its waitlist, and palliative care is not listed
 - A short weekly selection drawn from PubMed, not every paper from a fixed, published list of journals
 - No UK positioning — operated by MediSum LLC, a Delaware company with its principal office in North Carolina; its terms and privacy policy are built around US practice, including linking accounts to the US National Provider Identifier registry
 - Funding model not stated (see above)
@@ -298,7 +298,7 @@ The difference from The Monday Clinical Brief is who pays and what you see. MCB 
 | **Evidence Alerts** | 90 journals, rated for quality and relevance | Email alerts (frequency not stated) | Not stated | Free |
 | **Medscape AI** | General medical literature via AI look-up | On-demand (look-up) | Minimal | Free (ad-funded) |
 | **MediSummary** | Ranked selection across 70+ specialties | Weekly (company claim; unconfirmed) | Not stated | ~US$197/year |
-| **MediSum** | PubMed studies picked for your subspecialties (7 specialties) | Weekly (Monday email) | Not stated | Free |
+| **MediSum** | PubMed studies picked for your subspecialties (11 specialties; more on a waitlist) | Weekly (Monday email) | Not stated | Free |
 
 ## How to Choose the Right Service for You
 
@@ -326,4 +326,4 @@ For a broader introduction to managing medical literature, see our [guide to med
 
 ---
 
-*Last updated: November 2026. Pricing and features current as of publication. Services and their offerings change; please verify current details with providers.*
+*Last updated: December 2026. Pricing and features current as of publication. Services and their offerings change; please verify current details with providers.*

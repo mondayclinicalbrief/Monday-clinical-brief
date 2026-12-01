@@ -4,7 +4,7 @@ seoTitle: "Journal Summary Subscription vs Free Alerts"
 metaDescription: "Free journal alerts or a paid summary subscription? We compare coverage, signal-to-noise, CPD value and time cost for UK doctors."
 description: "Free journal alerts or a paid summary subscription? A practical comparison of coverage, signal-to-noise, and time cost for busy UK doctors."
 date: 2026-04-28
-updated: 2026-11-16
+updated: 2026-12-01
 cluster: "Journal Summary Subscription"
 schemaType: "Article"
 pillar: false
@@ -54,7 +54,7 @@ The good services provide four things:
 3. **Specialty relevance.** Summaries are tagged or streamed by specialty so a palliative care consultant is not reading through cardiology before they find something useful.
 4. **CPD-friendly formatting.** Reflection prompts, citations, and publication dates are built in, so logging the reading takes a minute rather than ten.
 
-The cost is typically £20 to £300 per year depending on the service. Free email digests now exist too — [MediSum](/blog/medical-journal-digest/best-medical-journal-digest-services-uk/#medisum), for seven specialties, is one — so the question is no longer only what a digest costs, but who pays for it. The time saving is real. A UK GP reading a weekly digest in fifteen minutes instead of managing five RSS feeds saves most of an hour every week — and actually absorbs what they read.
+The cost is typically £20 to £300 per year depending on the service. Free email digests now exist too — [MediSum](/blog/medical-journal-digest/best-medical-journal-digest-services-uk/#medisum), open now in eleven specialties, is one — so the question is no longer only what a digest costs, but who pays for it. The time saving is real. A UK GP reading a weekly digest in fifteen minutes instead of managing five RSS feeds saves most of an hour every week — and actually absorbs what they read.
 
 ## The Honest Comparison
 
