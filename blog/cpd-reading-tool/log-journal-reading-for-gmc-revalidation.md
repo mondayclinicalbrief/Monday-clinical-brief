@@ -95,7 +95,7 @@ If your digest service includes reflection prompts and a structured format, this
 
 Every Monday Clinical Brief digest is formatted so that each paper summary includes:
 
-- A suggested reflection prompt ("What would you change in clinic this week?").
+- A "Log as CPD" button that opens the MCB CPD Tracker with the title, journal, date and summary filled in, and three reflection questions ready to answer.
 - Clean citation and DOI details you can paste directly into a log.
 - A format short enough that a full reflection fits into five minutes of writing.
 
@@ -103,7 +103,7 @@ You can export or screenshot a digest to your appraisal system. Over a year, a w
 
 ### Logging it into FourteenFish
 
-The most common UK revalidation portfolio is FourteenFish — and if you are considering something else, we compare [the alternatives for logging CPD](/blog/cpd-reading-tool/fourteenfish-alternatives-cpd-logging/). The workflow is short: read the digest, then in FourteenFish add a CPD entry, choose "reading" or "self-directed learning" as the activity type, paste the citation, write two sentences against the reflection prompt, and record the time spent (a 15-minute read is 15 minutes of CPD). The MCB CPD Tracker, included with an annual subscription, keeps the running record if you would rather log as you go and transfer in a batch at appraisal time.
+The most common UK revalidation portfolio is FourteenFish — and if you are considering something else, we compare [the alternatives for logging CPD](/blog/cpd-reading-tool/fourteenfish-alternatives-cpd-logging/). The workflow is short: read the digest, then in FourteenFish add a CPD entry, choose "reading" or "self-directed learning" as the activity type, paste the citation, write two sentences on what you learned and what you will change, and record the time spent (a 15-minute read is 15 minutes of CPD). The MCB CPD Tracker, included with an annual subscription, keeps the running record if you would rather log as you go and transfer in a batch at appraisal time.
 
 It is worth knowing the wider direction of travel here: in May 2026, BMJ Future Health partnered with Learner+ to use AI to turn informal learning into structured, FourteenFish-compatible CPD, and BMJ Group relaunched BMJ Portfolio in July 2026 — free, with AI-assisted reflection and direct FourteenFish integration. The tooling around CPD reflection is getting easier across the board — but the underlying requirement is unchanged, and a weekly reading habit with a two-sentence reflection still satisfies it cleanly.
 

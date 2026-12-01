@@ -114,6 +114,6 @@ Check the current position with the GMC and your own college before relying on a
 
 ---
 
-The Monday Clinical Brief summarises every new paper from the five highest-impact journals in your specialty, every Monday, across 31 UK specialties. Each summary carries the citation and a reflection prompt, so the reading you already do turns into a CPD entry in about five minutes. The MCB CPD Tracker is included free with an annual subscription.
+The Monday Clinical Brief summarises every new paper from the five highest-impact journals in your specialty, every Monday, across 31 UK specialties. Each summary carries the citation and a "Log as CPD" button that opens the MCB CPD Tracker with the details filled in and three reflection questions ready to answer, so the reading you already do turns into a CPD entry in about five minutes. The MCB CPD Tracker is included free with an annual subscription.
 
 [Subscribe to The Monday Clinical Brief](/#subscribe) — £20 a year, no advertising, no sponsored content.

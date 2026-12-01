@@ -118,7 +118,7 @@ We should be straight about this, because it is the reason this page exists.
 
 The Monday Clinical Brief is **not** a FourteenFish alternative. It is not an appraisal portfolio and it will not produce your submission. If that is what you need, take one of the platforms above.
 
-What it replaces is the work upstream of the log. We summarise every new paper from the five highest-impact journals in your specialty, every Monday, across 31 UK specialties — with the citation and a reflection prompt attached, so a CPD entry takes about five minutes rather than an evening. The MCB CPD Tracker, included free with an annual subscription, keeps the running record and exports to appraisal formats, so evidence can be attached to FourteenFish or any other portfolio at appraisal time.
+What it replaces is the work upstream of the log. We summarise every new paper from the five highest-impact journals in your specialty, every Monday, across 31 UK specialties — with the citation and a "Log as CPD" button attached, so a CPD entry takes about five minutes rather than an evening. The MCB CPD Tracker, included free with an annual subscription, keeps the running record and exports to appraisal formats, so evidence can be attached to FourteenFish or any other portfolio at appraisal time.
 
 In other words: the sensible setup for most GPs is FourteenFish for the appraisal, and something that reduces the reading burden feeding it. Those are complementary, not competing.
 

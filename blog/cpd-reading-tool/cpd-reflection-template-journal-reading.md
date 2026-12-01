@@ -110,7 +110,7 @@ Over a year, this produces 50+ log entries. No padding, no cramming the weekend 
 
 ## How MCB Aligns
 
-Every MCB digest is designed so that each paper summary includes the information you need for this template — citation, DOI, a short description of the clinical question, and a reflection prompt.
+Every MCB digest is designed so that each paper summary includes the information you need for this template — citation, DOI and the clinical question the study asked, plus a "Log as CPD" button that opens the MCB CPD Tracker with the details filled in and three reflection questions ready to answer.
 
 You can export a digest and paste entries directly into your CPD system. We do not write the reflection for you — that part has to be yours — but we make the scaffolding almost invisible.
 

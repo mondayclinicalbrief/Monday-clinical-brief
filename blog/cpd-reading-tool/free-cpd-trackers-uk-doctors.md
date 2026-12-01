@@ -114,7 +114,7 @@ None of these reduces the amount of reading you have to do. That is the honest g
 
 A tracker records that you read something. It does not help you work out what was worth reading in the first place — which, for most doctors, is where the time actually goes. The logging is five minutes. Working out which of the week's papers matter is the hour.
 
-That is the problem The Monday Clinical Brief exists to solve, and it is a different problem from tracking. We summarise every new paper from the five highest-impact journals in your specialty, weekly, across 31 UK specialties, with the citation and a reflection prompt attached to each. The MCB CPD Tracker is included free with an annual subscription and is built around that weekly rhythm.
+That is the problem The Monday Clinical Brief exists to solve, and it is a different problem from tracking. We summarise every new paper from the five highest-impact journals in your specialty, weekly, across 31 UK specialties, with the citation and a "Log as CPD" button attached to each. The button opens the tracker with the details filled in and three reflection questions ready to answer. The MCB CPD Tracker is included free with an annual subscription and is built around that weekly rhythm.
 
 If your problem is purely logging, take one of the free options above — genuinely, they are fine, and the spreadsheet is fine. If your problem is that you cannot keep up with the literature in the first place, no tracker will fix it.
 

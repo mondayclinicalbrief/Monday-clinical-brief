@@ -91,7 +91,7 @@ Ask for a transparent total before subscribing, and put the renewal date in your
 
 ## How MCB Is Priced
 
-The Monday Clinical Brief is £20 per year for a single specialty, with a four-week free trial. A card is taken at signup, and nothing is charged if you cancel before the trial ends. That price includes the weekly digest, specialty coverage of the top five journals in that field, reflection prompts formatted for CPD, and the full archive.
+The Monday Clinical Brief is £20 per year for a single specialty, with a four-week free trial. A card is taken at signup, and nothing is charged if you cancel before the trial ends. That price includes the weekly digest, specialty coverage of the top five journals in that field, and a "Log as CPD" button on every paper that opens the MCB CPD Tracker, which is included.
 
 No tiered features. No upsells. If you want a second specialty, you subscribe twice.
 
