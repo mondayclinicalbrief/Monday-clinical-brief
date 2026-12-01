@@ -14,7 +14,7 @@ faqs:
   - question: "Does reading medical journals count as CPD?"
     answer: "Yes. The GMC recognises journal reading with reflection as a valid CPD activity. To count, you need to document what you read, what you learned, and how it applies to your practice."
   - question: "How many CPD points can I earn from reading?"
-    answer: "Most Royal Colleges award 0.5 to 1 CPD credit per hour of documented reading. If you spend 30 minutes each week reading a journal digest and reflecting, that could add up to 25+ credits per year."
+    answer: "In the college schemes that still use credits, such as the physicians' Federation scheme and the Royal College of Surgeons of England, one credit is about one hour of learning. So 30 minutes a week reading a journal digest and reflecting adds up to around 25 credits a year. The RCGP no longer asks GPs to count credits at all."
   - question: "What does my appraiser want to see from CPD reading?"
     answer: "Appraisers look for evidence of reflective practice — not just a list of papers. They want to see what you read, what you learned, and crucially, what you changed or confirmed in your practice as a result."
   - question: "What is a CPD reading log?"
@@ -49,7 +49,7 @@ Your appraiser will look for evidence that you engaged with the material (not ju
 
 ### Types of CPD Credit for Reading
 
-Reading medical literature can be categorised under several CPD domains depending on your Royal College framework. Under the RCGP system, it falls within knowledge and skills. Under the Federation of Royal Colleges of Physicians, it aligns with clinical effectiveness. The important point is that reading counts, provided it is structured, relevant, and documented.
+Where reading sits depends on your college's framework. The physicians' Federation scheme counts private reading as personal CPD, alongside external and internal CPD. The RCGP lists personal reading and online research among the activities that count. The important point is that reading counts, provided it is structured, relevant, and documented.
 
 ## The Problem with Unstructured Journal Reading
 
