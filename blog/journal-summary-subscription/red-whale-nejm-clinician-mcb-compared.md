@@ -4,13 +4,13 @@ seoTitle: "Red Whale vs NEJM Clinician vs MCB (2026)"
 metaDescription: "Red Whale (£210 a course), NEJM Clinician (£75/yr) and MCB (£20/yr) do three different jobs. A 2026 UK comparison — and why most combine them."
 description: "A 2026 UK comparison of Red Whale, NEJM Clinician and The Monday Clinical Brief. Three price points, three different jobs — and an honest case for using them together rather than choosing one."
 date: 2026-05-29
-updated: 2026-11-03
+updated: 2026-12-01
 cluster: "Journal Summary Subscription"
 schemaType: "Article"
 pillar: false
 faqs:
   - question: "Is Red Whale better value than NEJM Clinician or The Monday Clinical Brief?"
-    answer: "They are not the same product, so 'better value' depends on the job. Red Whale (around £210 per twice-yearly online course, or about £250 in person) is an intensive update course with a CPD certificate, weighted to primary care. NEJM Clinician (~£75/year) is expert commentary on selected papers, mainly for generalists. The Monday Clinical Brief (£20/year per specialty) is a weekly current-awareness digest covering 31 specialties. Many clinicians use a combination because each solves a different problem."
+    answer: "They are not the same product, so 'better value' depends on the job. Red Whale (around £210 per twice-yearly online course, or about £270 in person) is an intensive update course with a CPD certificate, weighted to primary care. NEJM Clinician (~£75/year) is expert commentary on selected papers, mainly for generalists. The Monday Clinical Brief (£20/year per specialty) is a weekly current-awareness digest covering 31 specialties. Many clinicians use a combination because each solves a different problem."
   - question: "Can I use Red Whale, NEJM Clinician and MCB together?"
     answer: "Yes, and most readers who use more than one do exactly that. A twice-yearly course (Red Whale) refreshes and certifies; expert commentary (NEJM Clinician) goes deep in one specialty; a weekly digest (MCB) keeps you current between courses. The total cost of all three is still below a single UpToDate individual subscription."
   - question: "Does Red Whale give a CPD certificate?"
@@ -41,7 +41,7 @@ Different jobs. Different cadences. Different things to do with the result.
 
 ## Red Whale (~£210 per course)
 
-Red Whale runs update courses — most famously the GP Update — delivered in person and online, twice a year, with a written handbook of "pearls" and a CPD certificate on completion. The Autumn/Winter 2026-27 GP Update is £210 online, on demand from 14 October 2026 with live sessions from 21 November to March 2027, or £250 in person. Both include a year of Red Whale Knowledge, its online article library — the in-person price adds a printed handbook and lunch. Red Whale also sells all-access memberships: Red Whale Unlimited at £420 a year covers every online course plus the library, and Red Whale Knowledge at £130 a year covers the searchable article library alone. NB Medical's Hot Topics course occupies the same niche at a similar price — the Autumn 2026 course, live on 8 October and on demand afterwards, is £195.
+Red Whale runs update courses — most famously the GP Update — delivered in person and online, twice a year, with a written handbook of "pearls" and a CPD certificate on completion. The Autumn/Winter 2026-27 GP Update is £210 online, on demand for 12 months from purchase, with live online sessions running to March 2027. In person it is £270, with the next dates from April 2027. Both include a year of Red Whale Knowledge, its online article library — the in-person price adds a printed handbook and lunch. Red Whale also sells all-access memberships: Red Whale Unlimited at £420 a year covers every online course plus the library, and Red Whale Knowledge at £130 a year covers the searchable article library alone. NB Medical's Hot Topics GP Update occupies the same niche at a similar price: £195 for the Autumn–Winter 2026 online course or for a live webinar, with Winter 2026–27 dates from 22 January 2027. NB Medical also sells NB Plus at £355 a year, which bundles all its Hot Topics webinars with Ask Archie, its AI learning assistant.
 
 **What you are buying:** a structured, taught refresh. Someone has done the synthesis, decided what changed in the last six months, and built it into a day you sit through. You come out with a handbook, a certificate, and the reassurance of having been brought up to date in one concentrated hit.
 
