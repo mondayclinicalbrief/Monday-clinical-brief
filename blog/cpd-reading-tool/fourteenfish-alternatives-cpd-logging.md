@@ -4,16 +4,16 @@ seoTitle: "FourteenFish Alternatives for Logging CPD"
 metaDescription: "Looking for a FourteenFish alternative? An honest comparison of Clarity, BMJ Portfolio, GP Tools and spreadsheets — and when to just stay put."
 description: "The realistic alternatives to FourteenFish for UK doctors, what each does better, and the cases where FourteenFish is still the right answer."
 date: 2026-07-25
-updated: 2026-09-18
+updated: 2026-12-01
 cluster: "CPD and Revalidation"
 clusterSlug: "cpd-reading-tool"
 schemaType: "Article"
 pillar: false
 faqs:
   - question: "What are the main alternatives to FourteenFish?"
-    answer: "For the full appraisal portfolio, Clarity (Agilio) is the main commercial rival, and GP Tools is a free option for NHS GPs. For logging and reflection only, BMJ Portfolio, your Royal College diary, or a spreadsheet all work. Which is right depends on whether you need the appraisal submission or just the log."
+    answer: "For the full appraisal portfolio, Clarity (Agilio) is the main commercial rival, and GP Tools is a lower-cost option for GPs (free for the first 12 months, then £39.99 a year). For logging and reflection only, BMJ Portfolio, your Royal College diary, or a spreadsheet all work. Which is right depends on whether you need the appraisal submission or just the log."
   - question: "Is there a free alternative to FourteenFish?"
-    answer: "Yes — GP Tools is free for NHS GPs and includes patient survey and MSF feedback, and BMJ Portfolio is free for logging CPD from any source, and since July 2026 it integrates directly with FourteenFish and offers AI-assisted reflection. It is also worth knowing that FourteenFish itself is free until you submit your appraisal, which makes the cost comparison closer than it looks."
+    answer: "Yes — BMJ Portfolio is free for logging CPD from any source, and since July 2026 it integrates directly with FourteenFish and offers AI-assisted reflection. GP Tools is free for your first 12 months, then £39.99 a year, with patient survey and MSF feedback included. It is also worth knowing that FourteenFish itself is free until you submit your appraisal, which makes the cost comparison closer than it looks."
   - question: "Should I switch away from FourteenFish?"
     answer: "Usually not, if it is working. It is the most widely used GP appraisal toolkit in the UK, your appraiser will know it, and the effective cost is low — 30% off for RCGP members, and fully funded for five years for GPs who gained CCT from 2021 onwards. Switching portfolio platforms mid-cycle costs you continuity for little gain."
   - question: "Can I use more than one tool?"
@@ -54,9 +54,9 @@ The main commercial rival. Comparable portfolio management with a stronger built
 
 ### GP Tools
 
-Free for NHS GPs, GMC and NHS compliant, with patient survey and MSF feedback included at no extra cost — usually the expensive extras.
+Built on NHS England's Medical Appraisal Template. Your first 12 months are free, then it costs £39.99 a year, with unlimited patient surveys and MSF feedback included — usually the expensive extras. GP registrars use it free until they finish training.
 
-**Choose it if:** you are an NHS GP and want a complete portfolio at no cost.
+**Choose it if:** you are a GP and want a complete portfolio with the surveys included in one low price.
 **Against:** GPs only, and a smaller ecosystem than the commercial platforms.
 
 ### Your NHS appraisal platform
@@ -105,7 +105,7 @@ Five columns — date, source, time spent, what you learned, impact on practice.
 |---|---|---|---|---|
 | **FourteenFish** | ~£40–50/yr, 30% off RCGP, free until submission | Yes | Good | UK default; appraisers know it |
 | Clarity (Agilio) | Paid | Yes | Good | Bundles CPD content |
-| GP Tools | Free | Yes | Fair | NHS GPs only; MSF included |
+| GP Tools | 12 months free, then £39.99/yr | Yes | Fair | GPs only; surveys and MSF included |
 | NHS platform | Employer-funded | Yes | Basic | SARD, PReP, L2P, MARS |
 | BMJ Portfolio | Free | No | Good | Any source; integrates directly with FourteenFish |
 | iatroX | Paid (all-access) | No | Good | Reference tool first; AI reflection prompts, PDF export |

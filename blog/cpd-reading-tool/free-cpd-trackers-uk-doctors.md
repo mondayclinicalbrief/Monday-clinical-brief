@@ -4,16 +4,16 @@ seoTitle: "Free CPD Trackers for UK Doctors (2026)"
 metaDescription: "The genuinely free ways for UK doctors to track CPD — BMJ Portfolio, college diaries, NHS platforms and spreadsheets — and what each costs you elsewhere."
 description: "A straight comparison of the free CPD tracking options open to UK doctors, what each one actually covers, and where the hidden cost sits."
 date: 2026-07-25
-updated: 2026-09-18
+updated: 2026-12-01
 cluster: "CPD and Revalidation"
 clusterSlug: "cpd-reading-tool"
 schemaType: "Article"
 pillar: false
 faqs:
   - question: "Is there a genuinely free CPD tracker for UK doctors?"
-    answer: "Yes, several. BMJ Portfolio is free and records CPD from any source, and since its July 2026 relaunch it integrates directly with FourteenFish and offers AI-assisted reflection. GP Tools is free for NHS GPs. Most Royal Colleges include a CPD diary with membership, and NHS appraisal platforms are provided by your employer or deanery at no personal cost. A spreadsheet is free and, for logging reading, entirely adequate."
+    answer: "Yes, several. BMJ Portfolio is free and records CPD from any source, and since its July 2026 relaunch it integrates directly with FourteenFish and offers AI-assisted reflection. GP Tools gives GPs their first 12 months free, then costs £39.99 a year. Many Royal Colleges include a CPD diary with membership, and NHS appraisal platforms are provided by your employer or deanery at no personal cost. A spreadsheet is free and, for logging reading, entirely adequate."
   - question: "Is FourteenFish free?"
-    answer: "Partly. You can use the Appraisal Toolkit without paying and only pay at the point you submit your appraisal to your appraiser. RCGP members get 30% off, and the RCGP fully funds it for five years for GPs who gained CCT from 2021 onwards while they remain members."
+    answer: "Partly. You can use the Appraisal Toolkit without paying and only pay at the point you submit your appraisal to your appraiser. It then costs £49.99 a year, or £34.99 for RCGP members, and the RCGP fully funds it for five years for GPs who gained CCT from 2021 onwards while they remain members."
   - question: "Do I need a dedicated CPD tool at all?"
     answer: "No. The GMC does not require any particular format — it requires evidence of reflective learning. A five-column spreadsheet filled in weekly satisfies that completely. The tool matters far less than the habit."
   - question: "What is the catch with free CPD trackers?"
@@ -50,10 +50,10 @@ Three things arrived with the relaunch and are worth knowing: **it integrates di
 
 ### Your Royal College diary — free with membership
 
-Most colleges include a CPD diary. RCGP members get theirs at no extra cost, along with a substantial library of free CPD content. The RCP, RCS and others run equivalent schemes.
+Many colleges include a CPD diary. The physicians' colleges run an online CPD diary and app for members and fellows. The RCGP no longer asks GPs to count credits, and its members get 30% off FourteenFish instead (below). Check what your own college includes.
 
 **Covers:** logging, with prompts aligned to your own college's scheme — which is a real advantage at appraisal.
-**Doesn't cover:** it is only free if you already pay membership. RCGP fees for 2026–27 run from £162 to £645 depending on earnings; BMA standard membership is £46.25 a month. Free at the margin, not free.
+**Doesn't cover:** it is only free if you already pay membership. RCGP fees for 2026–27 run from £162 to £645 depending on earnings; BMA standard membership is £49.25 a month from October 2026. Free at the margin, not free.
 **Best for:** anyone already holding membership. If you are paying the fee, use what it includes.
 
 ### NHS appraisal platforms — free because your employer pays
@@ -64,33 +64,33 @@ SARD, PReP, L2P and trust-specific systems, plus MARS in Wales. Provided through
 **Doesn't cover:** they are generally built for the annual cycle rather than for weekly logging, and most require manual entry.
 **Best for:** everyone, because you will be submitting through one of these anyway. Worth knowing which before you choose a logging tool.
 
-### GP Tools — free for NHS GPs
+### GP Tools — free for the first year
 
-A free appraisal and revalidation portfolio for NHS GPs, GMC and NHS compliant, with patient survey and MSF feedback included at no extra cost.
+An appraisal and revalidation portfolio for GPs, built on NHS England's Medical Appraisal Template. Your first 12 months are free, then it costs £39.99 a year, with unlimited patient surveys and MSF colleague feedback included. GP registrars use it free until they finish training.
 
 **Covers:** portfolio and the feedback instruments, which are usually the expensive extras.
-**Doesn't cover:** GPs only.
-**Best for:** NHS GPs who want a full portfolio without a subscription.
+**Doesn't cover:** GPs only, and free only for the first year.
+**Best for:** GPs who want a full portfolio with the feedback surveys included in one low price.
 
 ### FourteenFish — free until you submit
 
-Worth including because the pricing is widely misunderstood. You can use the Appraisal Toolkit and only pay when you submit to your appraiser. List price is around £40–50 a year, RCGP members get 30% off, and the RCGP fully funds five years for GPs who gained CCT from 2021 onwards.
+Worth including because the pricing is widely misunderstood. You can use the Appraisal Toolkit and only pay when you submit to your appraiser. It costs £49.99 a year including VAT, or £34.99 for RCGP members, and the RCGP fully funds five years for GPs who gained CCT from 2021 onwards while they remain members.
 
 **Best for:** most UK GPs, given it is the default platform and the effective cost is low or nil. We cover [the alternatives to it here](/blog/cpd-reading-tool/fourteenfish-alternatives-cpd-logging/).
 
-### Praktiki — free, and it logs itself
+### Praktiki — free for GPs and oncologists, and it logs itself
 
-A microlearning app built around short clinical cases, pitched at five minutes a day. The reason it belongs on a page about trackers rather than a page about courses is the automatic bit: its own RCGP listing describes automatic CPD tracking, with CPD points synced to FourteenFish. You do the learning, and the logging happens.
+A microlearning app built around short clinical cases, pitched at five minutes a day, and free for UK GPs and oncologists. The reason it belongs on a page about trackers rather than a page about courses is the automatic bit: its own app listing says it records your CPD automatically, and you can download the log or sync it with FourteenFish. You do the learning, and the logging happens.
 
-Worth understanding why it costs you nothing. Praktiki sells clinical programmes to pharmaceutical companies, charities and medical societies, and its homepage displays them as partners. The clinician side is free because the funding comes from the other side. That is a normal arrangement in UK medical education and not a reason to avoid it — but it is worth knowing who paid for the module you are reflecting on, particularly if the topic sits near a product.
+Worth understanding why it costs you nothing. Praktiki's homepage says it helps pharma, medical societies and healthcare organisations create clinical cases and share them with their clinicians. The clinician side is free because the paying customers are on the other side. That is a normal arrangement in UK medical education and not a reason to avoid it — but it is worth knowing who paid for the module you are reflecting on, particularly if the topic sits near a product.
 
 **Covers:** the learning and the logging, in one motion.
 **Doesn't cover:** it is modules, not your own reading. Anything you read elsewhere still has to be logged elsewhere.
-**Best for:** doctors who want CPD hours to accumulate without thinking about it, and who are comfortable with industry-funded content.
+**Best for:** GPs and oncologists who want CPD hours to accumulate without thinking about it, and who are comfortable with content made for pharma and society clients.
 
 ### A spreadsheet — free, and better than it sounds
 
-Five columns: date, source, time spent, what you learned, impact on practice. That is the whole structure the GMC asks for.
+Five columns: date, source, time spent, what you learned, impact on practice. The GMC sets no required format, so that is enough.
 
 **Covers:** logging, completely.
 **Doesn't cover:** nothing does it for you. No prompts, no reminders, no export formatting.
@@ -103,9 +103,9 @@ Five columns: date, source, time spent, what you learned, impact on practice. Th
 | BMJ Portfolio | Free | Yes | No | Source-agnostic; direct FourteenFish integration; AI reflection support |
 | College diary | Free with membership | Yes | Partly | Membership £162–£645 (RCGP, 2026–27) |
 | NHS platform | Employer-funded | Basic | Yes | SARD, PReP, L2P, MARS (Wales) |
-| GP Tools | Free | Yes | Yes | NHS GPs only; includes MSF and survey |
-| FourteenFish | Free until submission | Yes | Yes | ~£40–50/yr, 30% off for RCGP members |
-| Praktiki | Free | Automatic | No | Modules, not your own reading; syncs to FourteenFish; industry-funded |
+| GP Tools | Free for 12 months, then £39.99/yr | Yes | Yes | GPs only; surveys and MSF included; free for GP registrars |
+| FourteenFish | Free until submission | Yes | Yes | £49.99/yr, or £34.99 for RCGP members |
+| Praktiki | Free (GPs, oncologists) | Automatic | No | Modules, not your own reading; syncs to FourteenFish; made for pharma and society clients |
 | Spreadsheet | Free | Yes | No | You supply the structure |
 
 ## Where the real cost is

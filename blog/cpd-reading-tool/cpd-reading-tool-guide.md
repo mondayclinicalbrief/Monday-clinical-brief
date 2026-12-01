@@ -4,6 +4,7 @@ seoTitle: "How to Earn CPD Points by Reading Journals"
 metaDescription: "Journal reading counts towards CPD if you log it properly. How UK doctors turn reading they already do into appraisal-ready CPD points, with examples."
 description: "How to turn your journal reading into verifiable CPD credits — with tools, templates, and strategies for UK doctors preparing for appraisal and revalidation."
 date: 2026-03-17
+updated: 2026-12-01
 permalink: /blog/cpd-reading-tool/guide/
 cluster: "CPD and Revalidation"
 clusterSlug: "cpd-reading-tool"
@@ -42,7 +43,7 @@ The key requirements are that the learning activity is relevant to your practice
 
 ### What the GMC Expects at Appraisal
 
-At your annual appraisal, you need to present evidence of CPD across a range of activities. The GMC expects a minimum of 50 CPD credits per year, with a mix of activity types. Reading-based CPD is a recognised and valued category, but it needs to be evidenced properly.
+At your annual appraisal, you need to present evidence of CPD across a range of activities. The GMC sets no minimum number of CPD credits; it expects CPD every year, covering your whole scope of practice, with reflection. Some colleges still recommend 50 credits a year, and the RCGP advises GPs not to count at all ([how many CPD points you need](/blog/cpd-reading-tool/how-many-cpd-points-do-i-need/)). Reading-based CPD is a recognised and valued category, but it needs to be evidenced properly.
 
 Your appraiser will look for evidence that you engaged with the material (not just that you received it), that it was relevant to your scope of practice, and that you reflected on how it might change your approach. A simple statement like "I read some journals" is insufficient. A log showing specific papers read, dates, and brief reflective notes is exactly what appraisers want to see.
 

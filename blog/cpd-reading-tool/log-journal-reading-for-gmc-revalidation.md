@@ -4,7 +4,7 @@ seoTitle: "How to Log Journal Reading for GMC Revalidation"
 metaDescription: "A step-by-step guide to logging medical journal reading for GMC revalidation. What counts, what to include, and how to present it to your appraiser."
 description: "How to turn the reading you already do into documented CPD your appraiser will accept — with exact examples and a template."
 date: 2026-05-19
-updated: 2026-09-01
+updated: 2026-12-01
 cluster: "CPD and Revalidation"
 clusterSlug: "cpd-reading-tool"
 schemaType: "Article"
@@ -21,7 +21,7 @@ This guide shows exactly what to log, the level of detail required, and how to p
 
 Under *Good Medical Practice* and the Medical Profession (Responsible Officers) Regulations, every licensed UK doctor must participate in annual appraisal and revalidation every five years. CPD is one of the six types of supporting information you present.
 
-The GMC does not mandate a minimum number of CPD hours — that is a Royal College matter. Most colleges set 50 credits per year, with at least 25 from formal learning. Journal reading with reflection is consistently recognised.
+The GMC does not mandate a minimum number of CPD hours — that is a Royal College matter. Some colleges still set 50 credits a year (the physicians' scheme asks for at least 25 of them from external clinical CPD), while the RCGP advises GPs not to count credits at all. Journal reading with reflection is consistently recognised.
 
 What the GMC *does* require is that each piece of supporting information includes:
 

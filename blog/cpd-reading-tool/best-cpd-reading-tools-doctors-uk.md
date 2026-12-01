@@ -4,7 +4,7 @@ seoTitle: "Best CPD Tools for UK Doctors (2026)"
 metaDescription: "CPD tools for UK doctors compared: portfolios, reading logs and trackers. What each one records, how it feeds your appraisal, and which fits your workflow."
 description: "A practical comparison of CPD reading tools for UK doctors — what they track, how they integrate with appraisal portfolios, and which suits your workflow."
 date: 2026-04-21
-updated: 2026-09-18
+updated: 2026-12-01
 cluster: "CPD and Revalidation"
 clusterSlug: "cpd-reading-tool"
 schemaType: "Article"
@@ -112,7 +112,7 @@ Is it free or subscription-based? Does your trust or professional body already p
 - Limited mobile experience
 - Export functionality is basic
 
-**Cost:** Free with BMA membership. Standard membership is £46.25 per month — around £555 a year, or £37 a month after tax relief. Resident doctors pay less on a sliding scale by years since qualification, starting at £10.83 a month in the first year. Students and IMGs new to the UK are free in their first year. Check the [BMA subscription rates](https://www.bma.org.uk/join/subscription-costs) for current figures.
+**Cost:** Free with BMA membership. Standard membership is £49.25 per month from October 2026 — around £591 a year; the BMA quotes £29.55 a month after tax relief. Resident doctors pay less on a sliding scale by years since qualification, starting at £13.83 a month in the first year. IMGs new to the UK are free in their first year, and so are first-year students who set up a direct debit for year two. Check the [BMA subscription rates](https://www.bma.org.uk/join/subscription-costs) for current figures.
 
 **Who it suits:** BMA members who want a straightforward, included tool without paying extra. Suitable for doctors who are comfortable with simpler interfaces.
 
