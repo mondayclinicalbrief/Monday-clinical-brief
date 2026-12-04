@@ -25,6 +25,9 @@
 #   /abn — Association of British Neurologists monthly e-news item (agreed 27 Nov 2026)
 /abn  /index.html  200
 /ABN  /abn  301!
+#   /scts — Society for Cardiothoracic Surgery in GB & Ireland, email to members (Dec 2026)
+/scts  /index.html  200
+/SCTS  /scts  301!
 
 # Netlify Functions exposed under /api/ (used by digest unsubscribe links)
 /api/*    /.netlify/functions/:splat  200
