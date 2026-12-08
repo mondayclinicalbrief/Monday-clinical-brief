@@ -27,7 +27,7 @@ Full summary: [Tirzepatide in the GP QOF 2026/27](/blog/medical-journal-digest/t
 
 ## Diabetes: SGLT2 inhibitors first-line
 
-The February 2026 NG28 update — still working through into practice — made **SGLT2 inhibitors first-line** for almost all adults with type 2 diabetes, with metformin reserved for those who cannot use them. The two metabolic changes together make this a heavy quarter for primary-care prescribing review.
+The February 2026 NG28 update — still working through into practice — made **SGLT2 inhibitors part of first-line treatment** for most adults with type 2 diabetes, **alongside modified-release metformin**, which is started first. An SGLT2 inhibitor on its own is for people who cannot take metformin. The two metabolic changes together make this a heavy quarter for primary-care prescribing review.
 
 Full summary: [NICE NG28 February 2026: SGLT2 inhibitors first-line](/blog/medical-journal-digest/nice-ng28-type-2-diabetes-2026/).
 

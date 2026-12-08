@@ -1,96 +1,96 @@
 ---
 title: "SGLT2 Inhibitors in UK Primary Care 2026: What NICE NG28 Means in Practice"
 seoTitle: "SGLT2 Inhibitors UK 2026: NICE NG28 Prescribing"
-metaDescription: "After the February 2026 NG28 update, SGLT2 inhibitors are first-line for most adults with type 2 diabetes. The practical UK prescribing flow."
-description: "The 2026 NICE NG28 update made SGLT2 inhibitors first-line for most adults with type 2 diabetes. A practical guide to UK primary-care prescribing — agents, eligibility, cautions, sick-day rules, and what still requires metformin."
+metaDescription: "Since the February 2026 NG28 update, most adults with type 2 diabetes start metformin and an SGLT2 inhibitor together. The practical UK prescribing flow."
+description: "The 2026 NICE NG28 update made an SGLT2 inhibitor part of first-line treatment for most adults with type 2 diabetes, alongside modified-release metformin. A practical guide to UK primary-care prescribing — agents, who gets what, the order of starting, cautions and sick-day advice."
 date: 2026-05-19
+updated: 2026-12-08
 cluster: "Medical Journal Digest"
 schemaType: "MedicalWebPage"
 pillar: false
 signup:
   eyebrow: "For general practice"
   heading: "Guidelines catch up. The journals get there first."
-  body: "The case for SGLT2 inhibitors was built paper by paper, years before NG28 moved them first-line. Every Monday we send one email with each new paper from the five general practice journals we hand-pick, summarised and linked to the original."
+  body: "The case for SGLT2 inhibitors was built paper by paper, years before NG28 moved them into first-line treatment. Every Monday we send one email with each new paper from the five general practice journals we hand-pick, summarised and linked to the original."
   specialty: general-practice
   note: "Run the practice diabetes clinic? Add Endocrinology for £5 a year for Diabetes Care, Diabetologia and three more."
 faqs:
   - question: "Which SGLT2 inhibitors are licensed for type 2 diabetes in the UK?"
-    answer: "Four SGLT2 inhibitors are licensed in the UK for type 2 diabetes: dapagliflozin, empagliflozin, canagliflozin and ertugliflozin. Dapagliflozin and empagliflozin are the agents most commonly used in UK primary care and most commonly preferred on local formularies. The BNF entry for each agent is the authoritative reference for licensed indications, doses, and renal cut-offs."
-  - question: "When should metformin still be used as first-line under NG28 2026?"
-    answer: "Metformin remains a legitimate first-line option for patients with a contraindication or intolerance to SGLT2 inhibitors. These include active diabetic ketoacidosis, recurrent or severe genitourinary infection, significant volume depletion, severe foot disease (especially with prior amputation), an inability to follow sick-day rules safely, and patient preference after informed discussion. Metformin is also the first-line choice during pregnancy or breastfeeding where indicated."
-  - question: "What are the key cautions when initiating an SGLT2 inhibitor?"
-    answer: "Three cautions stand out. Euglycaemic diabetic ketoacidosis: rare but serious, more likely with intercurrent illness, fasting, low-carbohydrate diet, or alcohol. Genitourinary infections: thrush and uncomplicated UTI are common, especially in the first months. Foot care: routine foot examination at initiation and continued vigilance, particularly for patients with prior ulcer or amputation. Volume depletion should also be considered in elderly patients on diuretics."
-  - question: "What sick-day rules should patients on an SGLT2 inhibitor know about?"
-    answer: "Patients should pause their SGLT2 inhibitor during acute illness — particularly vomiting, severe diarrhoea, sepsis, or surgery — until they are eating and drinking normally and not at risk of dehydration. Ketone testing is reasonable for symptomatic patients, especially those with concurrent type 1 features or on a low-carbohydrate diet. NICE NG28 2026 codifies the sick-day conversation as part of initiation, not an afterthought."
+    answer: "Four SGLT2 inhibitors are licensed in the UK for type 2 diabetes: dapagliflozin, empagliflozin, canagliflozin and ertugliflozin. Dapagliflozin and empagliflozin are the agents most often preferred on local formularies, and they are the two NICE names for adults with an eGFR between 20 and 30. The BNF entry for each agent is the authoritative reference for licensed indications, doses and renal thresholds."
+  - question: "Does NG28 2026 replace metformin with an SGLT2 inhibitor?"
+    answer: "No. For most adults, NICE recommends modified-release metformin and an SGLT2 inhibitor together. Metformin is started first and the SGLT2 inhibitor added as soon as metformin is at the maximum tolerated dose. An SGLT2 inhibitor on its own is recommended when metformin is contraindicated or not tolerated."
+  - question: "What should I check before starting an SGLT2 inhibitor?"
+    answer: "NICE asks prescribers to check for increased risk of diabetic ketoacidosis before starting: a previous episode of DKA, intercurrent illness, risk of dehydration or volume depletion, or a very low carbohydrate or ketogenic diet. Modifiable risks should be addressed first. In frailty, NICE says to offer an SGLT2 inhibitor only if the person's frailty does not put them at risk of adverse events such as volume depletion or hypotension."
+  - question: "What sick-day advice applies to SGLT2 inhibitors?"
+    answer: "The MHRA advises interrupting SGLT2 inhibitor treatment in patients admitted to hospital for major surgery or an acute serious medical illness, monitoring ketones meanwhile (blood ketones are preferred to urine), and restarting once ketone values are normal and the patient's condition has stabilised. Practice sick-day advice for illness at home should follow your local guidance."
   - question: "Does this update change prescribing for patients already on metformin?"
-    answer: "Not automatically. Patients on metformin monotherapy with HbA1c at target, no cardiovascular or renal indication for SGLT2 addition, and no specific clinical reason to change do not need their regimen changed. The NG28 2026 update changes the default for new prescribing decisions; existing therapy should be reviewed at the usual cycle. That said, many patients on the existing diabetes register will now qualify for SGLT2 addition and a targeted review is the highest-yield response."
+    answer: "Not automatically. The 2026 update changes the default for new prescribing decisions; existing therapy is reviewed at the usual cycle. Many people on metformin monotherapy will now be candidates for an added SGLT2 inhibitor, so a targeted register review, starting with those with cardiovascular or kidney disease, is the highest-yield response."
 ---
 
-The February 2026 NICE NG28 update moved SGLT2 inhibitors to first-line therapy for most adults with type 2 diabetes. We covered the headline shift in our [NG28 update summary](/blog/medical-journal-digest/nice-ng28-type-2-diabetes-2026/). This post is the operational companion piece — the agents, the eligibility, the cautions, and the workflow at the GP-appointment level.
+The February 2026 NICE NG28 update made an SGLT2 inhibitor part of first-line treatment for most adults with type 2 diabetes. It did not replace metformin. For most people, NICE now recommends **modified-release metformin and an SGLT2 inhibitor together**, with metformin started first. We covered the headline shift in our [NG28 update summary](/blog/medical-journal-digest/nice-ng28-type-2-diabetes-2026/). This post is the operational companion piece: the agents, who gets what, the order of starting, the cautions and the workflow at GP-appointment level.
 
-It is written for UK GPs, GP registrars, GP pharmacists, advanced clinical practitioners, and trainees in primary care and general medicine. The NICE guideline and the BNF entry for each licensed agent remain the authoritative references. This post summarises and links; it does not substitute for clinical judgement.
+It is written for UK GPs, GP registrars, GP pharmacists, advanced clinical practitioners and trainees in primary care and general medicine. The [NICE guideline](https://www.nice.org.uk/guidance/ng28) and the BNF entry for each licensed agent remain the authoritative references. This post summarises and links; it does not substitute for clinical judgement.
 
 ## The licensed agents in the UK
 
-Four SGLT2 inhibitors are licensed in the UK for type 2 diabetes: dapagliflozin, empagliflozin, canagliflozin and ertugliflozin. Each has its own licensing nuances and renal cut-offs, but for primary-care prescribing the relevant distinction is local-formulary status rather than head-to-head agent choice.
+Four SGLT2 inhibitors are licensed in the UK for type 2 diabetes: dapagliflozin, empagliflozin, canagliflozin and ertugliflozin. NICE's recommendations apply to SGLT2 inhibitors as a class, with one exception: for adults with an eGFR of 20 to 30, NICE names dapagliflozin or empagliflozin.
 
-In most UK integrated care boards and health boards, dapagliflozin and empagliflozin are the preferred agents. Both have the strongest cardiovascular and renal outcome trials behind them and the widest range of licensed indications (type 2 diabetes, heart failure with reduced or preserved ejection fraction, and chronic kidney disease). For most patients in most settings, agent choice is straightforward: prescribe the local-formulary preferred SGLT2 inhibitor unless there is a clinical reason to do otherwise.
+In most UK integrated care boards and health boards, dapagliflozin and empagliflozin are the preferred agents. Both are also licensed for heart failure and chronic kidney disease. For most patients, prescribe the local-formulary SGLT2 inhibitor unless there is a clinical reason not to.
 
-Renal function matters at initiation. Each agent has a minimum eGFR below which initiation is not licensed, and a lower threshold below which continuation is not recommended. The BNF and SmPC are the authoritative sources for these thresholds and they update intermittently; checking before initiation, particularly for patients with stage 3 or 4 CKD, is essential.
+Renal function matters at initiation. Each agent has its own licensed eGFR thresholds for starting and continuing, and they change from time to time. Check the BNF and the summary of product characteristics before starting, particularly in stage 3 or 4 CKD.
 
-## Who is now eligible for first-line SGLT2 therapy
+## What NICE now recommends at the start
 
-Under the 2026 NG28 framework, almost every adult newly diagnosed with type 2 diabetes is eligible. The pathway is no longer "metformin first, escalate later." It is "SGLT2 first-line, with metformin co-initiated or used as the alternative where appropriate."
+NICE recommends SGLT2 inhibitors as much for their cardiovascular and renal benefits as for glucose lowering. The first-line choice depends on the person's comorbidities:
 
-The eligibility framework prioritises four overlapping groups for early or simultaneous-with-diagnosis SGLT2 initiation.
+- **No relevant comorbidity, heart failure (any ejection fraction) or obesity:** offer modified-release metformin and an SGLT2 inhibitor.
+- **Atherosclerotic cardiovascular disease:** offer modified-release metformin, an SGLT2 inhibitor, and subcutaneous semaglutide (up to 1 mg once a week).
+- **Early-onset type 2 diabetes:** offer modified-release metformin and an SGLT2 inhibitor, and consider adding a GLP-1 receptor agonist or tirzepatide.
+- **Chronic kidney disease, eGFR 30 or more:** offer modified-release metformin and an SGLT2 inhibitor.
+- **eGFR 20 to under 30:** offer dapagliflozin or empagliflozin and a DPP-4 inhibitor.
+- **eGFR under 20:** consider a DPP-4 inhibitor.
+- **Frailty:** offer modified-release metformin. Offer an SGLT2 inhibitor only if the person's frailty does not put them at risk of adverse events such as volume depletion or hypotension.
 
-**Established cardiovascular disease.** Type 2 diabetes plus prior MI, stroke, angina, peripheral arterial disease, or revascularisation. The trial evidence is strongest here, and these patients gain the most.
+**If metformin is contraindicated or not tolerated,** NICE recommends an SGLT2 inhibitor on its own (with semaglutide for atherosclerotic cardiovascular disease, and a GLP-1 receptor agonist or tirzepatide considered in early-onset diabetes). In frailty, the choice is an SGLT2 inhibitor if frailty doesn't put the person at risk, and a DPP-4 inhibitor if it does.
 
-**Heart failure (any ejection fraction).** Empagliflozin and dapagliflozin have established licensed indications in heart failure independent of diabetes. For a patient with both, SGLT2 therapy is core treatment for the heart failure as well as the diabetes.
+## Start metformin first
 
-**Chronic kidney disease.** Patients with type 2 diabetes and CKD with eGFR within the licensed range benefit from SGLT2 inhibition at the level of progression, not only glycaemia. The 2026 NG28 update treats this benefit as a primary indication, not a secondary consideration.
+Two drugs from diagnosis does not mean two prescriptions on day one. NICE says to introduce the medicines one at a time, **starting with metformin and checking tolerability**, then to **start the SGLT2 inhibitor as soon as metformin is at the maximum tolerated dose**. Where a GLP-1 receptor agonist or tirzepatide is also planned, it follows once the SGLT2 inhibitor is at its maximum tolerated dose.
 
-**High pre-treatment HbA1c.** Patients with HbA1c well above target at diagnosis benefit from earlier intensification. Combination initiation with metformin at diagnosis is now explicitly supported in this group.
+## Where an SGLT2 inhibitor isn't the right addition
 
-For patients who do not fall into one of these groups — younger adults, low cardiovascular risk, modestly elevated HbA1c — SGLT2 monotherapy at diagnosis remains the new default. Metformin can be added if glycaemic targets are not met, or co-initiated if patient preference and clinical judgement support it.
+- **Frailty**, where volume depletion or hypotension is a real risk. NICE also asks prescribers to review the whole treatment plan so the person takes the smallest effective number of medicines at the lowest effective dose.
+- **eGFR under 20**, where NICE recommends a DPP-4 inhibitor instead.
+- **A modifiable risk of diabetic ketoacidosis that hasn't been addressed**, such as a very low carbohydrate or ketogenic diet. NICE says treatment may need to wait until the diet has changed.
+- **Pregnancy, breastfeeding, and people who could become pregnant:** NICE asks prescribers to check the summary of product characteristics for each medicine's contraindications and precautions.
 
-## When metformin still leads
+## The cautions that matter most in practice
 
-The 2026 NG28 update repositions metformin; it does not retire it. Metformin remains the first-line agent in several circumstances.
+**Diabetic ketoacidosis.** Before starting, NICE asks you to check for increased risk: a previous episode of DKA, intercurrent illness, risk of dehydration or volume depletion, or a very low carbohydrate or ketogenic diet. Patients on an SGLT2 inhibitor should talk to you before starting such a diet, because treatment may need to be suspended while they follow it. Ketoacidosis on an SGLT2 inhibitor can present with only moderately raised blood glucose (the MHRA gives below 14 mmol/L as an example), which can delay the diagnosis.
 
-**SGLT2 contraindication.** Active DKA, type 1 diabetes wrongly classified, severe foot disease (particularly with prior amputation), or recurrent severe genitourinary infection. Pregnancy and breastfeeding remain metformin-led where pharmacological therapy is indicated.
+**Sick-day advice.** The MHRA advises interrupting the SGLT2 inhibitor in patients admitted for major surgery or an acute serious medical illness, monitoring ketones meanwhile (blood ketones are preferred to urine), and restarting once ketones are normal and the condition has stabilised. For illness at home, give the sick-day advice in your local guidance at initiation, not later.
 
-**SGLT2 intolerance.** Recurrent thrush, recurrent UTI, intractable volume depletion, or symptomatic euglycaemic ketosis on previous exposure.
+**Genital infection and Fournier's gangrene.** The BNF lists balanoposthitis and vulvovaginal disorders among the common side effects. Fournier's gangrene (necrotising fasciitis of the genitalia or perineum) is rare but has been reported with SGLT2 inhibitors. The MHRA advises stopping the SGLT2 inhibitor and starting urgent treatment if it is suspected, and telling patients to seek urgent help for severe pain, tenderness, redness or swelling in the genital or perineal area with fever or feeling unwell. A urogenital infection or perineal abscess may come first.
 
-**Patient preference.** After an informed conversation about cardiovascular and renal benefit, some patients will prefer metformin. The 2026 NG28 frames patient preference as a legitimate first-line determinant, not an obstacle to be overcome.
-
-**Frailty and limited life expectancy.** For older adults with significant frailty, polypharmacy, or limited life expectancy, the calculus shifts. Long-term cardiorenal benefit is less relevant; tolerability and simplicity matter more. Metformin (or no pharmacological therapy at all) is often the right answer.
-
-## The three cautions that matter most in practice
-
-**Euglycaemic diabetic ketoacidosis** is rare but serious. SGLT2 inhibitors lower blood glucose by increasing urinary glucose excretion; patients can be in DKA at glucose levels that look reassuring. The risk rises with intercurrent illness, fasting, low-carbohydrate diet, alcohol excess, and perioperative periods. The sick-day rule is to pause the SGLT2 inhibitor during acute illness until eating and drinking are restored. Patients should know this at initiation.
-
-**Genitourinary infections.** Genital thrush is common, particularly in the first three months and particularly in women. Uncomplicated UTI is more common but rarely a reason to discontinue therapy. Personal hygiene advice at initiation is worthwhile; pre-emptive antifungal treatment is not routinely indicated. Recurrent or severe GU infection is a reason to consider discontinuation.
-
-**Foot care and amputation risk.** The early canagliflozin trial signal around lower-limb amputation prompted ongoing vigilance across the class. NG28 2026 codifies a documented foot examination at SGLT2 initiation and continued foot vigilance throughout therapy. For patients with prior ulcer, neuropathy, or amputation, the risk-benefit balance shifts and deserves a deliberate conversation.
+**Foot care.** The MHRA's lower-limb amputation advice, mainly affecting toes, centres on canagliflozin. Monitor patients on canagliflozin who have risk factors for amputation, and consider stopping it if foot complications develop. For **every** SGLT2 inhibitor, advise patients about routine preventive foot care and adequate hydration, and keep to standard diabetic foot care.
 
 ## The initiation workflow in primary care
 
 A practical sequence for a new type 2 diabetes diagnosis under NG28 2026:
 
-1. Confirm the diagnosis and exclude type 1 diabetes (autoantibodies if clinically indicated; consider GAD-65 and C-peptide where there is doubt).
-2. Baseline assessment: HbA1c, eGFR, urine ACR, lipid profile, BP, weight, foot examination, structured education referral.
-3. Explain the prescribing choice. For most patients, the conversation is "the first-line drug for diabetes has changed, and this one has heart and kidney benefits as well as lowering your blood sugar."
-4. Initiate the formulary-preferred SGLT2 inhibitor. Co-initiate metformin if HbA1c is well above target or cardiovascular comorbidity supports it.
-5. Document the sick-day rules conversation. Some practices issue a written summary card; this is good practice.
-6. Schedule a follow-up at six to eight weeks: HbA1c trajectory, tolerability, GU symptoms, foot status.
-7. Review and titrate as usual.
+1. Confirm the diagnosis and consider whether this could be type 1 diabetes.
+2. Baseline assessment: HbA1c, eGFR, urine ACR, lipid profile, blood pressure, weight, foot examination, structured education referral.
+3. Place the person in NICE's groups above: comorbidity, eGFR and frailty decide the first-line combination.
+4. Check DKA risk and address anything modifiable before planning the SGLT2 inhibitor.
+5. Start modified-release metformin and titrate to the maximum tolerated dose.
+6. Add the formulary SGLT2 inhibitor as soon as metformin is at the maximum tolerated dose. Give sick-day and foot-care advice at that appointment, and document it.
+7. Review tolerability, genital symptoms and HbA1c trajectory, then continue as usual.
 
-For existing patients on metformin monotherapy, the workflow is different. Targeted register review — patients with cardiovascular comorbidity, CKD, or rising HbA1c — is the highest-yield use of clinical time. Not every patient on stable metformin monotherapy needs their regimen changed because the guideline has moved. Many of them, however, will benefit from SGLT2 addition once the conversation is had.
+For existing patients on metformin monotherapy, the workflow is different. Targeted register review — people with cardiovascular disease, CKD or a rising HbA1c first — is the highest-yield use of clinical time. Not everyone on stable metformin needs their regimen changed because the guideline has moved, but many will benefit from an added SGLT2 inhibitor once the conversation is had.
 
 ## Related reading
 
-- [NICE NG28 February 2026: SGLT2 inhibitors move first-line for type 2 diabetes](/blog/medical-journal-digest/nice-ng28-type-2-diabetes-2026/) — the guideline summary this prescribing guide builds on.
+- [NICE NG28 February 2026: what changed for type 2 diabetes](/blog/medical-journal-digest/nice-ng28-type-2-diabetes-2026/) — the guideline summary this prescribing guide builds on.
 - [Tirzepatide in the GP QOF 2026/27](/blog/medical-journal-digest/tirzepatide-gp-qof-2026/) — the year's other major primary-care prescribing change.
 - [Menopause and HRT guidance UK 2026 (NICE NG23)](/blog/medical-journal-digest/menopause-hrt-nice-ng23-2026/) — another 2026 NICE update that reshapes a common general-practice conversation.
 - [SGLT2 inhibitors for CKD in UK primary care 2026 (TA1075)](/blog/medical-journal-digest/sglt2-inhibitors-ckd-uk-primary-care-2026/) — the same drug class for kidney protection, now including CKD without diabetes.
@@ -98,7 +98,9 @@ For existing patients on metformin monotherapy, the workflow is different. Targe
 
 ## A note on what this post is — and is not
 
-This is a practical summary of the 2026 NICE NG28 update aimed at UK primary-care clinicians. It is not a substitute for the NICE guideline, the BNF entry for each licensed agent, or local prescribing policy. Clinical decisions remain the responsibility of the prescribing clinician. Where doubt exists, the NICE visual summary at [nice.org.uk/guidance/ng28](https://www.nice.org.uk/guidance/ng28) and the BNF are the references to consult.
+This is a practical summary of the 2026 NICE NG28 update and the MHRA's SGLT2 inhibitor safety advice, for UK primary-care clinicians. It is not a substitute for the NICE guideline, the BNF entry for each licensed agent, the MHRA Drug Safety Updates or local prescribing policy. Clinical decisions remain the responsibility of the prescribing clinician. Where doubt exists, the NICE visual summary at [nice.org.uk/guidance/ng28](https://www.nice.org.uk/guidance/ng28) and the BNF are the references to consult.
+
+Sources: [NICE NG28, Initial medicines and How to introduce medicines](https://www.nice.org.uk/guidance/ng28/chapter/Initial-medicines) (last updated 18 February 2026); MHRA Drug Safety Updates on [diabetic ketoacidosis](https://www.gov.uk/drug-safety-update/sglt2-inhibitors-updated-advice-on-the-risk-of-diabetic-ketoacidosis), [ketone monitoring during treatment interruption](https://www.gov.uk/drug-safety-update/sglt2-inhibitors-monitor-ketones-in-blood-during-treatment-interruption-for-surgical-procedures-or-acute-serious-medical-illness), [Fournier's gangrene](https://www.gov.uk/drug-safety-update/sglt2-inhibitors-reports-of-fournier-s-gangrene-necrotising-fasciitis-of-the-genitalia-or-perineum) and [lower-limb amputation](https://www.gov.uk/drug-safety-update/sglt2-inhibitors-updated-advice-on-increased-risk-of-lower-limb-amputation-mainly-toes); [BNF: dapagliflozin](https://bnf.nice.org.uk/drugs/dapagliflozin/).
 
 ## How MCB fits in
 
