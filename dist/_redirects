@@ -28,6 +28,9 @@
 #   /scts — Society for Cardiothoracic Surgery in GB & Ireland, email to members (Dec 2026)
 /scts  /index.html  200
 /SCTS  /scts  301!
+#   /ukka — UK Kidney Association member newsletter item (agreed 9 Dec 2026)
+/ukka  /index.html  200
+/UKKA  /ukka  301!
 
 # Netlify Functions exposed under /api/ (used by digest unsubscribe links)
 /api/*    /.netlify/functions/:splat  200
