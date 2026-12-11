@@ -5,7 +5,7 @@ seoTitle: "Palliative Care Journal Digest for NHS Clinicians"
 metaDescription: "Every new paper from palliative care's five leading journals, every Monday. Written by a Consultant in Palliative Medicine, NHS Wales."
 description: "Every new palliative care paper from the field's five leading journals, every Monday. Plain-language summaries, written for NHS clinicians by a serving consultant in the specialty."
 date: 2026-05-11
-updated: 2026-06-30
+updated: 2026-12-11
 cluster: "Medical Journal Digest"
 schemaType: "MedicalWebPage"
 pillar: false
@@ -13,7 +13,7 @@ author: "Dr Tim Hamilton"
 authorBio: "Consultant in Palliative Medicine, Aneurin Bevan University Health Board (ABUHB), NHS Wales. Founder, The Monday Clinical Brief."
 faqs:
   - question: "What palliative care journals does The Monday Clinical Brief cover?"
-    answer: "Each week we cover the top-impact palliative care journals including BMJ Supportive & Palliative Care, Journal of Palliative Medicine, Supportive Care in Cancer, Palliative Medicine, and the Journal of Pain and Symptom Management. Papers are selected for clinical relevance to NHS practice."
+    answer: "Each week we cover the top-impact palliative care journals including BMJ Supportive & Palliative Care, BMC Palliative Care, Supportive Care in Cancer, Palliative Medicine, and the Journal of Pain and Symptom Management. Papers are selected for clinical relevance to NHS practice."
   - question: "Is The Monday Clinical Brief written by a palliative care clinician?"
     answer: "Yes. The Monday Clinical Brief was founded by Tim Hamilton, a Consultant in Palliative Medicine at Aneurin Bevan University Health Board (ABUHB), NHS Wales. The palliative care digest is curated with direct specialty experience."
   - question: "How much does the palliative care digest cost?"
@@ -35,7 +35,7 @@ Concise summaries. Links to the originals. Nothing else.
 Each week we draw from the highest-impact palliative care journals, including:
 
 - BMJ Supportive & Palliative Care
-- Journal of Palliative Medicine
+- BMC Palliative Care
 - Supportive Care in Cancer
 - Palliative Medicine
 - Journal of Pain and Symptom Management
