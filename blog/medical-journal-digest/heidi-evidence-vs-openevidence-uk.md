@@ -4,7 +4,7 @@ seoTitle: "Heidi Evidence vs OpenEvidence: UK Verdict 2026"
 metaDescription: "OpenEvidence left the UK in April 2026. Heidi Evidence works here with limits — and NHS UK accounts are excluded from it entirely."
 description: "For UK clinicians the choice between Heidi Evidence and OpenEvidence is mostly settled by availability rather than quality: one withdrew from the UK, and the other works here with limits that fall hardest on NHS accounts. Here is where each stands, checked against both vendors' own documentation."
 date: 2026-08-30
-updated: 2026-11-03
+updated: 2026-12-11
 cluster: "Medical Journal Digest"
 schemaType: "MedicalWebPage"
 pillar: false
@@ -111,4 +111,4 @@ Then treat question-answering and keeping up as two separate jobs, because they 
 
 ---
 
-*Availability details in this article were checked against OpenEvidence's and Heidi's own published documentation on 30 August 2026, and re-checked on 1 November 2026. Usage figures for OpenEvidence are the company's own reported numbers. Clinical AI availability in the UK has changed several times in 2026 — verify current status before relying on any tool.*
+*Availability details in this article were checked against OpenEvidence's and Heidi's own published documentation on 30 August 2026, and re-checked on 1 November 2026. OpenEvidence's UK block was confirmed again at sign-up on 11 December 2026. Usage figures for OpenEvidence are the company's own reported numbers. Clinical AI availability in the UK has changed several times in 2026 — verify current status before relying on any tool.*
