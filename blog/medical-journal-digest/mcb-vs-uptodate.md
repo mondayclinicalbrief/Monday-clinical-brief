@@ -4,7 +4,7 @@ seoTitle: "Monday Clinical Brief vs UpToDate: Which Do You Need?"
 metaDescription: "UpToDate is a clinical reference; The Monday Clinical Brief is a weekly literature digest. They do different jobs — here is how to think about both."
 description: "UpToDate and MCB solve different problems. One is a reference you consult. The other is a digest that keeps you current. Most UK doctors need both — here's why."
 date: 2026-05-04
-updated: 2026-09-18
+updated: 2026-12-15
 cluster: "Medical Journal Digest"
 schemaType: "MedicalWebPage"
 pillar: false
@@ -12,11 +12,11 @@ faqs:
   - question: "Is The Monday Clinical Brief a cheaper alternative to UpToDate?"
     answer: "Not exactly — they solve different problems. UpToDate is a point-of-care reference tool: you use it when a patient is in front of you and you need to look something up. The Monday Clinical Brief is a current-awareness digest: it tells you what was published in your specialty last week, before a patient makes the question urgent. Most UK doctors who use both find they complement rather than replace each other."
   - question: "How much does UpToDate cost for UK doctors?"
-    answer: "UpToDate costs approximately £440 per year for individual UK subscribers. Most NHS trust and hospital staff have institutional access through their employer. UpToDate Pro Plus AI — the generative AI layer launched in 2026 — is currently only available in the US and Canada."
-  - question: "Is UpToDate Pro Plus AI available in the UK?"
-    answer: "No. UpToDate Pro Plus AI is currently restricted to US and Canada personal subscribers. UK individual subscribers pay the same price but do not receive access to the AI features."
+    answer: "A personal UpToDate subscription from its UK store is US$539 a year, priced in US dollars (checked 15 December 2026). It includes Expert AI, UpToDate's generative AI layer. Most NHS trust and hospital staff have institutional access through their employer, so check yours before you pay."
+  - question: "Is UpToDate Expert AI available in the UK?"
+    answer: "Yes. UpToDate's UK store lists Expert AI as part of the standard personal plan, at US$539 a year (checked 15 December 2026). Expert AI answers the clinical questions you ask it. It does not tell you what was published in your specialty last week, which is the job The Monday Clinical Brief does."
   - question: "What does The Monday Clinical Brief cost?"
-    answer: "£20 per year, with a four-week free trial. It covers 31 specialties and delivers every new peer-reviewed paper published that week in your chosen specialty's five highest-impact journals, every Monday morning."
+    answer: "£20 a year for one specialty, plus £5 for each extra, with a four-week free trial. It covers 31 specialties and delivers every new peer-reviewed paper published that week in your chosen specialty's five highest-impact journals, every Monday morning."
 ---
 
 UpToDate is one of the most widely used clinical resources in the NHS. The Monday Clinical Brief is a weekly journal digest for UK clinicians. They are not in direct competition — they solve different problems — but it is worth being precise about what each one does and does not do.
@@ -41,21 +41,17 @@ This is not a criticism. It is a design choice. UpToDate is a reference tool. Re
 
 The problem of staying current — knowing what to ask about before a patient forces the question — is a different job.
 
-## The UK AI caveat: what you're not getting
+## UpToDate's AI: now on sale in the UK, and still waiting to be asked
 
-In 2026, Wolters Kluwer launched UpToDate Pro Plus AI — a generative AI layer that allows natural-language questions with UpToDate-grounded answers and citations.
+UpToDate's AI layer is called Expert AI. You ask a clinical question in your own words and get an answer drawn from UpToDate's content, with its sources shown.
 
-**UK individual subscribers cannot use it.**
+**UK doctors can now buy it.** UpToDate's UK store lists Expert AI as part of the standard personal plan, at US$539 a year (checked 15 December 2026). When we last checked, in August, a UK doctor could not buy it at any price. That has changed, and this page now says so.
 
-UpToDate Pro Plus AI is currently available only to personal subscribers in the US and Canada. A UK doctor paying £440 per year for individual UpToDate access pays a comparable price to a US subscriber but receives a materially different product.
+Wolters Kluwer also sells Expert AI to hospitals, and has made it available inside Microsoft's Copilot tools, including Dragon Copilot, Microsoft 365 Copilot and Teams. So check what your trust provides before you pay yourself.
 
-The gap widened in June 2026. Wolters Kluwer and OpenAI expanded their collaboration, and UpToDate Expert AI — the enterprise generative-AI layer — is now embedded across the Microsoft Copilot ecosystem, including Dragon Copilot, Microsoft 365 Copilot and Teams. Wolters Kluwer reports more than half of its US enterprise customers signed, with a target near 70% by mid-2026. This is the deeper AI integration, and it is sold to institutions through Microsoft — not to a UK individual through a personal subscription.
+None of this changes what kind of tool UpToDate is. Expert AI is a faster way to ask UpToDate a question. It still waits to be asked. It will not tell you on Monday that a trial published last Tuesday changes how you manage a condition you see every week. You find that out only if you already knew to ask.
 
-Re-verified 17 August 2026: Expert AI now awards CME credits directly in the clinical workflow, and Wolters Kluwer reports it in use across roughly a third of its enterprise customers — around 1,600 US hospitals. The published availability list runs US, Canada, Australia, Hong Kong, Lebanon, Mongolia, Qatar and South Korea. The UK is still absent from it, no UK availability date has been published, and a UK individual still cannot buy the AI layer at any price.
-
-This is the same regulatory pattern driving OpenEvidence's withdrawal and ChatGPT for Clinicians' UK exclusion. US vendors are routing AI healthcare features through enterprise channels and markets where the regulatory path is clearer. The UK individual is, for now, outside both.
-
-UpToDate's main institutional rival, DynaMed, has moved the same way: its Dyna AI Mode (a retrieval-grounded AI answer layer) launched in 2026 but sits inside the institutional product, not an individual UK subscription. The pattern is consistent — the AI layer in these big reference tools is something your Trust or your Microsoft licence might carry, not something a UK individual can buy on its own. None of it is a digest, either: "DynaMed AI for your Trust, MCB for your inbox" is the honest split.
+DynaMed, UpToDate's main rival, has its own AI layer, Dyna AI. For individual subscribers it is sold in the USA only (checked 15 December 2026). Whichever reference you use, the split is the same: an AI reference for the question in front of you, a digest for what was published.
 
 ## What The Monday Clinical Brief does
 
@@ -63,7 +59,7 @@ MCB is a push tool. Every Monday morning, it sends you every new peer-reviewed p
 
 The job is current awareness — making sure that when a practice-changing trial is published in your field, you know about it that week rather than six months later.
 
-We cover 31 specialties. £20 a year. No AI features to be excluded from.
+We cover 31 specialties, at £20 a year for one and £5 for each extra. You never have to ask it anything.
 
 ## How they fit together
 
@@ -84,9 +80,9 @@ The gap UpToDate cannot fill is the one MCB is built for: the trial published la
 | **What it is** | Point-of-care clinical reference | Weekly peer-reviewed digest |
 | **How it works** | You search when you have a question | It arrives in your inbox every Monday |
 | **New paper discovery** | No — reactive only | Yes — proactive, weekly |
-| **UK individual price** | ~£440/year | £20/year |
+| **UK individual price** | US$539/year (UK store, 15 Dec 2026) | £20/year (+£5 per extra specialty) |
 | **NHS trust access** | Usually free via institution | Individual subscription |
-| **AI features (UK)** | Pro Plus AI / Expert AI not available to UK individuals | N/A |
+| **AI Q&A (UK)** | Expert AI, included in the UK personal plan | None: it is not a Q&A tool |
 | **CPD logging** | Not designed for it | UK revalidation-focused |
 | **Best for** | Answering clinical questions at the point of care | Staying current with the literature |
 

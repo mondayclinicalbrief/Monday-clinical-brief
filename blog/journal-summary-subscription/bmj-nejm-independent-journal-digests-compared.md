@@ -4,26 +4,26 @@ seoTitle: "BMJ vs NEJM Clinician vs Independent Digests (2026)"
 metaDescription: "How BMJ summaries, NEJM Clinician (£75/yr) and independent UK digests compare in 2026 — coverage, cost, and UK fit for busy clinicians."
 description: "A 2026 comparison of BMJ summaries, NEJM Clinician, UpToDate Expert AI, Heidi Evidence, OpenEvidence, ChatGPT for Clinicians, and independent digests like MCB — pricing, coverage, UK availability, and value for UK clinicians."
 date: 2026-04-25
-updated: 2026-11-03
+updated: 2026-12-15
 cluster: "Journal Summary Subscription"
 schemaType: "Article"
 pillar: false
 ---
 
-The clinical evidence market has changed faster in the last six months than in the previous five years. NEJM Journal Watch rebranded to NEJM Clinician and cut its UK price. UpToDate launched Expert AI — but only in the US and Canada for individual subscribers. Heidi Evidence arrived free for UK doctors with NICE and BMJ Group partnerships. OpenEvidence reached a $12 billion valuation and signalled UK expansion. ChatGPT for Clinicians launched in the US two days before this article was written.
+The clinical evidence market has changed faster in the last six months than in the previous five years. NEJM Journal Watch rebranded to NEJM Clinician and cut its UK price. UpToDate launched Expert AI, and by December its UK store listed it in the standard personal plan. Heidi Evidence arrived free for UK doctors with NICE and BMJ Group partnerships. OpenEvidence reached a $12 billion valuation and signalled UK expansion. ChatGPT for Clinicians launched in the US two days before this article was written.
 
 Every one of these products is good. None of them does the same thing as the others.
 
 This guide compares the realistic options a UK doctor has in 2026 for staying current with the medical literature. We are not neutral — we run The Monday Clinical Brief — but we will tell you honestly when another service is the better fit.
 
-**Last updated:** 3 November 2026
+**Last updated:** 15 December 2026
 
 ## What's Changed Since 2025
 
 If you read a journal-digest comparison article written before late 2025, several of its assumptions are now out of date:
 
 - **NEJM Journal Watch is now NEJM Clinician.** The rebrand in November 2025 came with a redesigned platform, broader clinical context, and a UK price reduction to approximately **£75 per year**. The old £150–£250 figure is no longer current.
-- **UpToDate now ships an AI assistant — but not for UK individuals.** Expert AI is available to personal subscribers in the US and Canada only, with limited Enterprise Edition availability elsewhere. UK individual subscribers cannot yet use Expert AI.
+- **UpToDate now ships an AI assistant, and UK individuals can buy it.** UpToDate's UK store lists Expert AI as part of the standard personal plan, at US$539 a year (checked 15 December 2026).
 - **Free UK-focused AI tools now exist.** Heidi Evidence (February 2026) is free, partnered with NICE and BMJ Group, and built on Claude. It is not a digest, but it occupies adjacent mindshare.
 - **Foundation-model vendors are entering directly — but not in the UK.** ChatGPT for Clinicians launched 23 April 2026 and explicitly excludes UK and EEA users. OpenEvidence withdrew from the UK entirely on 27 April 2026. UK doctors lost both tools in the same fortnight due to AI regulatory uncertainty.
 
@@ -73,7 +73,7 @@ NEJM Journal Watch rebranded to **NEJM Clinician** in November 2025. The product
 
 UpToDate remains the dominant point-of-care clinical reference. In 2025–26, Wolters Kluwer added **Expert AI** — a generative AI layer that lets you ask natural-language questions and receive UpToDate-grounded answers with citations.
 
-**The UK caveat — important.** UpToDate Expert AI is currently **available only in the US and Canada** for personal subscriptions. Select Enterprise Edition accounts in Australia, Hong Kong, and a handful of other regions have access, but individual UK subscribers cannot yet use Expert AI. Standard UpToDate remains available in the UK, and most NHS trusts provide institutional access.
+**The UK position.** UpToDate's UK store lists Expert AI as part of the standard personal plan, at US$539 a year (checked 15 December 2026). When we first wrote this guide, UK individuals could not get it. Standard UpToDate remains available in the UK, and most NHS trusts provide institutional access.
 
 **How it relates to a digest:** UpToDate is not a journal digest. It is a clinical reference you consult when a patient is in front of you. It complements a digest rather than replacing one. If your trust provides UpToDate access, use it at the point of care; use a digest to stay current with the primary literature so you know when UpToDate's recommendations have been updated (or when they should be).
 
@@ -135,12 +135,12 @@ Independent digests are the growing third option. Services like The Monday Clini
 | | **BMJ** | **NEJM Clinician** | **UpToDate (+Expert AI)** | **Heidi Evidence** | **OpenEvidence** | **ChatGPT for Clinicians** | **MCB / Independent** |
 |---|---|---|---|---|---|---|---|
 | **What it is** | Summaries + commentary | Expert journal commentary | Reference + AI lookup | Evidence lookup | AI clinical reasoning | AI clinical assistant | Weekly journal digest |
-| **UK price** | £100–£400 (bundle) | ~£75/year | ~£440 / institutional | Free (base tier) | Withdrew from UK (Apr 2026) | Excludes UK/EEA | £20/year |
+| **UK price** | £100–£400 (bundle) | ~£75/year | US$539 / institutional | Free (base tier) | Withdrew from UK (Apr 2026) | Excludes UK/EEA | £20/year |
 | **Delivery** | Mixed (push + pull) | Push (weekly) | Pull | Pull | Pull | Pull | Push (Monday email) |
 | **Coverage model** | Mostly BMJ family | Expert picks across literature | Reference, not digest | On-demand lookup | On-demand lookup | On-demand lookup | Top 5 journals per specialty (complete) |
 | **UK guidelines (NICE)** | Strong | Limited | US-weighted | NICE partnership | US-focused | US-focused | Built in |
 | **CPD logging** | Strong (BMJ Learning) | CME (US-focused) | No | No | No | CME (US) | UK revalidation-focused |
-| **Available in UK now** | Yes | Yes | Yes (Expert AI: no) | Yes | No — withdrew Apr 2026 | No — excludes UK/EEA | Yes |
+| **Available in UK now** | Yes | Yes | Yes (Expert AI included) | Yes | No — withdrew Apr 2026 | No — excludes UK/EEA | Yes |
 
 ## Which to Pick
 
@@ -148,7 +148,7 @@ If you read one journal cover-to-cover and it is the BMJ, the BMJ products will 
 
 If you work in general medicine and want named-editor commentary, NEJM Clinician at £75 is now genuinely competitive and worth considering.
 
-If you need a clinical reference or Q&A tool at the point of care, the options depend on your access. UpToDate remains the dominant institutional reference (Expert AI restricted to US/Canada individuals). Heidi Evidence is a strong product but, for UK and EU clinicians, its evidence feature is restricted to out-of-session use — it cannot be invoked from inside an active session or see patient context — and NHS UK accounts are excluded from Evidence altogether. For the AI query tools UK clinicians can reach, see the comparison on our [OpenEvidence alternatives page](/blog/medical-journal-digest/openevidence-alternative-uk/).
+If you need a clinical reference or Q&A tool at the point of care, the options depend on your access. UpToDate remains the dominant institutional reference, and its UK personal plan now includes Expert AI. Heidi Evidence is a strong product but, for UK and EU clinicians, its evidence feature is restricted to out-of-session use — it cannot be invoked from inside an active session or see patient context — and NHS UK accounts are excluded from Evidence altogether. For the AI query tools UK clinicians can reach, see the comparison on our [OpenEvidence alternatives page](/blog/medical-journal-digest/openevidence-alternative-uk/).
 
 If you want **current awareness** — to know what was published last week in your specialty before a patient or colleague forces the question — none of the above is built for that job. That is the role a structured weekly digest serves.
 

@@ -4,7 +4,7 @@ seoTitle: "OpenEvidence Alternative UK: What to Use Now It's Gone"
 metaDescription: "OpenEvidence withdrew from the UK in April 2026 and has not returned. What UK doctors actually use instead — and what none of the replacements do."
 description: "OpenEvidence is gone from the UK. Here's what actually fills the gap — and why staying current with the literature is a different problem from clinical Q&A."
 date: 2026-05-03
-updated: 2026-12-11
+updated: 2026-12-15
 cluster: "Medical Journal Digest"
 schemaType: "MedicalWebPage"
 pillar: false
@@ -21,7 +21,7 @@ faqs:
   - question: "Does The Monday Clinical Brief replace OpenEvidence?"
     answer: "No — and it doesn't claim to. OpenEvidence answered clinical questions. The Monday Clinical Brief surfaces new peer-reviewed papers in your specialty each week. These are different problems. MCB is for keeping up with what's new before you need to ask a question about it."
   - question: "Can UK doctors use ClinicalKey AI or UpToDate Expert AI?"
-    answer: "Partly. ClinicalKey AI (Elsevier) is available to individual UK clinicians (paid, with a free trial) and to institutions, and answers clinical questions from Elsevier's peer-reviewed library. UpToDate Expert AI is different: standard UpToDate is widely used across the NHS through institutional access, but its generative AI layer — Pro Plus AI for individuals (US and Canada only) and Expert AI for enterprise (limited availability outside the US) — is not reachable by a UK individual today. Both ClinicalKey AI and standard UpToDate answer the questions you bring them — they don't surface what's newly published, which is the gap The Monday Clinical Brief fills."
+    answer: "Yes, both. ClinicalKey AI (Elsevier) is available to individual UK clinicians (paid, with a free trial) and to institutions, and answers clinical questions from Elsevier's peer-reviewed library. UpToDate's UK store lists Expert AI, its generative AI layer, as part of the standard personal plan at US$539 a year (checked 15 December 2026), and many NHS clinicians reach standard UpToDate through their trust. Both answer the questions you bring them. Neither surfaces what's newly published, which is the gap The Monday Clinical Brief fills."
   - question: "Is ChatGPT for Clinicians available in the UK?"
     answer: "No. ChatGPT for Clinicians launched on 23 April 2026 and explicitly excludes UK and EEA users."
   - question: "Is Medscape AI a good OpenEvidence alternative for UK doctors?"
@@ -60,20 +60,20 @@ It was not a tool for keeping up with the literature. It didn't surface what was
 
 That distinction matters, because these are two different problems.
 
-## The alternatives have matured (August 2026)
+## The alternatives have matured (December 2026)
 
-When OpenEvidence withdrew in April, the field of UK-usable replacements was thin. Four months on, it is fuller — but the picture is still uneven, because most of these are query tools and several are not actually open to UK NHS clinicians yet.
+When OpenEvidence withdrew in April, the field of UK-usable replacements was thin. Eight months on, it is fuller. Most of these are still query tools, and not all of them are open to every UK NHS clinician.
 
-| Tool | What it is | UK status (August 2026) | Cost |
+| Tool | What it is | UK status (December 2026) | Cost |
 |---|---|---|---|
 | **iatroX** | UK clinical Q&A, NICE/CKS/SmPC-grounded | Available — MHRA-registered, UKCA-marked | Free core; Premium ~£99/yr |
 | **Heidi Evidence** | Citation-backed clinical answers, BMJ/NICE-partnered | *Evidence* restricted to out-of-session use (UK/EU); *Scribe* available | Free tier + paid |
-| **Praxis Medicine** | Clinical AI search, NICE/CKS/NHS Digital-grounded | Newly launched (Apr 2026); individual access still settling | Not yet public |
-| **Vera Health** | Evidence answers + calculators; claims 300,000+ clinician users; ACEP clinical-policy integration; Deep Research Mode (Aug 2026) generates systematic-review-style reports across ~60 million papers | Available — no geographic restrictions; expanding in Europe (Italy, July 2026); UK guideline localisation still unclear | Free for verified clinicians |
-| **DR. INFO** | Cited answers built from guidelines and literature retrieved for each question; includes a scribe | Says it is available in the UK on the web and iPhone app (its UK page, updated 11 Nov 2026); EU-hosted; no UK regulatory status stated | Free tier + paid plans |
+| **Praxis Medicine** | Clinical AI search; licensed NICE, NICE CKS and FDB content | Available — web, iPhone and Android; listed as a medical device on the UK App Store | Free for GMC-verified doctors |
+| **Vera Health** | Evidence answers + calculators; says it has more than one million registered clinicians (December 2026); ACEP clinical-policy integration; Deep Research Mode (Aug 2026) generates systematic-review-style reports across ~60 million papers | Available — no geographic restrictions; Vera Search CE marked under EU MDR (its announcement, 3 Dec 2026); UK guideline localisation still unclear | Free for verified clinicians |
+| **DR. INFO** | Cited answers built from guidelines and literature retrieved for each question; includes a scribe | Says it is available in the UK on the web and iPhone app (its UK page, 11 Nov 2026); EU-hosted; says it is a CE-marked medical device under EU MDR (its Europe page, 14 Dec 2026) | Free tier + paid plans |
 | **Medscape AI** | Generative clinical reference for Medscape members; specialty-personalised, source-traced; AI Search added August 2026, US-first | Available — but no UK regulatory status: not UKCA-marked, not MHRA-registered, not DTAC-assessed | Free (ad-funded parent) |
 | **ClinicalKey AI** | Elsevier AI clinical Q&A, full-text books + journals, citation-backed | Available in UK — individual + institutional | Paid individual; free 14-day trial |
-| **UpToDate** | Point-of-care reference; Pro Plus / Expert AI is its Q&A layer | Standard available (often via NHS trust); AI Q&A layer not for UK individuals | ~£440/yr individual, or via trust |
+| **UpToDate** | Point-of-care reference; Expert AI is its Q&A layer | Available, often via NHS trust; UK store lists Expert AI in the personal plan | US$539/yr individual (UK store), or via trust |
 | **The Monday Clinical Brief** | Weekly literature digest, 31 specialties | Available now | £20/yr for one specialty; £5 per extra |
 
 The query tools above — iatroX, Heidi Evidence, Praxis, Vera, DR. INFO, Medscape AI, ClinicalKey AI and UpToDate — help you ask a question. None of them keep you current. That is a different job, and it is the one MCB does. Think of the digest as the reading layer none of these replace: it tells you what changed this week, so you know what to ask the query tool about in the first place.
@@ -82,7 +82,7 @@ One loop worth closing: Heidi Evidence now publishes its own "OpenEvidence alter
 
 ## For clinical Q&A: what's still available in the UK
 
-Two established names belong here, with an important difference between them. **ClinicalKey AI** (Elsevier) is the genuinely UK-available one — individual UK clinicians can subscribe (there's a free trial), and it answers from Elsevier's peer-reviewed library. There is a twist worth knowing: Elsevier co-developed it with OpenEvidence, so the tool UK clinicians can still reach shares its origins with the one that left — see [ClinicalKey AI vs OpenEvidence](/blog/medical-journal-digest/clinicalkey-ai-vs-openevidence/). **UpToDate** is the other: the standard reference is everywhere in the NHS via institutional access, but its generative AI Q&A layer — Pro Plus AI for individuals (US and Canada only) and Expert AI for enterprise (limited availability outside the US) — isn't something a UK individual can reach today (see [MCB vs UpToDate](/blog/medical-journal-digest/mcb-vs-uptodate/)). So for an AI answer you can actually use in the UK, ClinicalKey AI counts; UpToDate's AI layer mostly doesn't, yet. Either way, both answer what you *ask* — not what's *new*.
+Two established names belong here. **ClinicalKey AI** (Elsevier) is available to UK clinicians — individuals can subscribe (there's a free trial), and it answers from Elsevier's peer-reviewed library. There is a twist worth knowing: Elsevier co-developed it with OpenEvidence, so the tool UK clinicians can still reach shares its origins with the one that left — see [ClinicalKey AI vs OpenEvidence](/blog/medical-journal-digest/clinicalkey-ai-vs-openevidence/). **UpToDate** is the other: the standard reference is everywhere in the NHS via institutional access, and its UK store now lists Expert AI, its generative Q&A layer, as part of the standard personal plan (checked 15 December 2026; see [MCB vs UpToDate](/blog/medical-journal-digest/mcb-vs-uptodate/)). So a UK doctor can now buy an AI answer from either. Both answer what you *ask* — not what's *new*.
 
 ## For keeping up with the literature: that's a different problem
 

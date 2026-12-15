@@ -81,5 +81,5 @@ Choose ClinicalKey AI on its merits — the library is deep and the citations ar
 
 - [Looking for an OpenEvidence alternative in the UK?](/blog/medical-journal-digest/openevidence-alternative-uk/) — the full picture of what UK clinicians can use now, with every alternative compared.
 - [Two AI tools UK doctors lost, one restricted — and what works in their place](/blog/medical-journal-digest/uk-doctors-lost-ai-tools-2026/) — the wider regulatory pattern behind the withdrawals.
-- [MCB vs UpToDate](/blog/medical-journal-digest/mcb-vs-uptodate/) — the other established reference tool, and why its AI layer is still out of reach for UK individuals.
+- [MCB vs UpToDate](/blog/medical-journal-digest/mcb-vs-uptodate/) — the other established reference tool, whose AI layer UK doctors can now buy, and why it still waits to be asked.
 - [Heidi Evidence in the UK: what the in-session restriction actually blocks](/blog/medical-journal-digest/heidi-evidence-uk-in-session-restriction/) — a third tool, restricted rather than withdrawn.

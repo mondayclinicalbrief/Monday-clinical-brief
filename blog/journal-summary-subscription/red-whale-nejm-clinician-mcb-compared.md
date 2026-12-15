@@ -4,7 +4,7 @@ seoTitle: "Red Whale vs NEJM Clinician vs MCB (2026)"
 metaDescription: "Red Whale (£210 a course), NEJM Clinician (£75/yr) and MCB (£20/yr) do three different jobs. A 2026 UK comparison — and why most combine them."
 description: "A 2026 UK comparison of Red Whale, NEJM Clinician and The Monday Clinical Brief. Three price points, three different jobs — and an honest case for using them together rather than choosing one."
 date: 2026-05-29
-updated: 2026-12-01
+updated: 2026-12-15
 cluster: "Journal Summary Subscription"
 schemaType: "Article"
 pillar: false
@@ -12,13 +12,13 @@ faqs:
   - question: "Is Red Whale better value than NEJM Clinician or The Monday Clinical Brief?"
     answer: "They are not the same product, so 'better value' depends on the job. Red Whale (around £210 per twice-yearly online course, or about £270 in person) is an intensive update course with a CPD certificate, weighted to primary care. NEJM Clinician (~£75/year) is expert commentary on selected papers, mainly for generalists. The Monday Clinical Brief (£20/year per specialty) is a weekly current-awareness digest covering 31 specialties. Many clinicians use a combination because each solves a different problem."
   - question: "Can I use Red Whale, NEJM Clinician and MCB together?"
-    answer: "Yes, and most readers who use more than one do exactly that. A twice-yearly course (Red Whale) refreshes and certifies; expert commentary (NEJM Clinician) goes deep in one specialty; a weekly digest (MCB) keeps you current between courses. The total cost of all three is still below a single UpToDate individual subscription."
+    answer: "Yes, and most readers who use more than one do exactly that. A twice-yearly course (Red Whale) refreshes and certifies; expert commentary (NEJM Clinician) covers general medicine; a weekly digest (MCB) keeps you current in your own specialty between courses."
   - question: "Does Red Whale give a CPD certificate?"
     answer: "Yes. Red Whale courses attach a downloadable CPD certificate to each completed activity, which is one of their main draws. NEJM Clinician offers CME (US-oriented). The Monday Clinical Brief does not issue a certificate; reading time is logged as CPD through the free MCB CPD Tracker or a platform such as FourteenFish."
   - question: "How much does NEJM Clinician cost in the UK in 2026?"
     answer: "£75 a year, or £7.50 a month, on NEJM's UK store (checked 1 November 2026), following the November 2025 rebrand from NEJM Journal Watch and a UK price cut. It is one subscription, focused on general medicine, not a set of specialty tracks."
   - question: "Is UpToDate Expert AI available in the UK?"
-    answer: "No. As of 2026, UpToDate Expert AI is available to individual subscribers in the US and Canada only. UK individuals pay roughly £455/year for standard UpToDate without the Expert AI layer — the same price for a more limited product than US subscribers receive."
+    answer: "Yes. UpToDate's UK store lists Expert AI as part of the standard personal plan, at US$539 a year (checked 15 December 2026). Expert AI answers the questions you bring. It does not tell you what was published last week."
 ---
 
 Three of the products UK clinicians ask us about most sit at three very different price points: The Monday Clinical Brief at £20 a year, NEJM Clinician at around £75 a year, and Red Whale at roughly £210 per course, twice a year.
@@ -29,12 +29,12 @@ This guide explains what each does, where each earns its keep, and why most clin
 
 We run The Monday Clinical Brief, so we are not neutral. We will still tell you plainly when one of the other two is the right tool for the job.
 
-**Last updated:** 3 November 2026
+**Last updated:** 15 December 2026
 
 ## The Short Version
 
 - **Red Whale** is an intensive update *course* — a periodic refresher, primary-care weighted, with a CPD certificate. You buy time set aside to be taught.
-- **NEJM Clinician** is *expert commentary* — named editors telling you what they think is worth reading in one specialty, and why.
+- **NEJM Clinician** is *expert commentary* — named editors telling you what they think is worth reading across general medicine, and why.
 - **The Monday Clinical Brief** is *current awareness* — a weekly digest of what was actually published last week across 31 specialties, so nothing important slips past unread.
 
 Different jobs. Different cadences. Different things to do with the result.
@@ -77,17 +77,17 @@ NEJM Journal Watch rebranded to **NEJM Clinician** in November 2025, with a rede
 - It is **expert picks**, not complete coverage. You see what the editors flag, which is the point, but it means you are trusting their filter entirely.
 - UK-specific context (NICE, NHS pathways, Royal College positions) is limited; the editorial voice is American.
 
-**Best for:** hospital clinicians with one strong specialty focus who want named-editor commentary and do not need UK-specific framing.
+**Best for:** generalists who want named-editor commentary across general medicine and do not need UK-specific framing.
 
 ## The Monday Clinical Brief (£20/year)
 
-Every Monday morning, MCB sends the most important peer-reviewed papers published in the top five journals per specialty that week — plain-language summaries, links to the originals, nothing else. We hand-select the top journals per specialty and cover **31 specialties**, including the ones the larger services thin out, such as palliative medicine.
+Every Monday morning, MCB sends every new peer-reviewed paper published that week in the top five journals for your specialty — plain-language summaries, links to the originals, nothing else. We hand-select the top journals per specialty and cover **31 specialties**, including the ones the larger services thin out, such as palliative medicine.
 
 **Strengths:**
 
 - Lowest price of the three by an order of magnitude — £20 a year.
-- Additional specialties are **£5 each** — so a clinician with a special interest, or who works across two fields, adds breadth for a few pounds rather than buying a second full subscription. NEJM Clinician charges close to full price per extra track.
-- Widest specialty breadth: 31 specialties versus NEJM Clinician's 12.
+- Additional specialties are **£5 each** — so a clinician with a special interest, or who works across two fields, adds breadth for a few pounds rather than buying a second full subscription. NEJM Clinician is one subscription built around general medicine, so there is no specialty to add.
+- Widest specialty breadth: 31 specialties, each with its own five journals, where NEJM Clinician is built around general medicine.
 - Written for the UK reader, with NICE and Royal College context built in.
 - Push delivery — it arrives in your inbox; there is no app, no query, no algorithm to fight.
 - Reader-paid and ad-free: no sponsored papers, no pharmaceutical partnerships shaping what surfaces.
@@ -106,22 +106,22 @@ Every Monday morning, MCB sends the most important peer-reviewed papers publishe
 Here is the part the price ladder hides. These three are not competing for the same slot in your week. They fill different gaps:
 
 - **Red Whale** gives you a certified deep refresh twice a year.
-- **NEJM Clinician** gives you expert depth in your main specialty, continuously.
+- **NEJM Clinician** gives you named-editor commentary across general medicine, continuously.
 - **MCB** keeps you current across the whole field, every week, for the months between courses.
 
-A worked example. A GP does the Red Whale GP Update in spring and autumn — that is the certified refresh and the appraisal evidence. They read MCB every Monday to catch the practice-changing papers that land in the 24 weeks between courses, before a patient or a colleague forces the question. If they have a special interest — say, diabetes after the [February 2026 NICE NG28 update made SGLT2 inhibitors first-line](/blog/medical-journal-digest/nice-ng28-type-2-diabetes-2026/) — they add an NEJM Clinician track for depth there, or an extra MCB specialty for £5 if breadth matters more than commentary.
+A worked example. A GP does the Red Whale GP Update in spring and autumn — that is the certified refresh and the appraisal evidence. They read MCB every Monday to catch the practice-changing papers that land in the 24 weeks between courses, before a patient or a colleague forces the question. If they have a special interest — say, diabetes, after the [February 2026 NICE NG28 update brought an SGLT2 inhibitor into initial therapy alongside metformin](/blog/medical-journal-digest/nice-ng28-type-2-diabetes-2026/) — they add that specialty to MCB for £5, or NEJM Clinician if they want named-editor commentary across general medicine.
 
-The maths. Two Red Whale courses a year (~£420 — which, not coincidentally, is the same as Red Whale's all-access Unlimited annual membership) plus MCB (£20) is about **£440 — roughly the cost of a single standard UpToDate individual subscription** (~£455, see the sidebar), but covering a certified twice-yearly refresh *and* weekly current awareness rather than point-of-care lookup. Add one NEJM Clinician track for specialty depth and you are at around £515. The point is not that the bundle is cheap — it is that the money is spread across three genuinely different reading needs rather than paying a premium price for overlap.
+The maths. Two Red Whale courses a year (~£420 — which, not coincidentally, is the same as Red Whale's all-access Unlimited annual membership) plus MCB (£20) is about **£440**, covering a certified twice-yearly refresh *and* weekly current awareness. Add NEJM Clinician and you are at around £515. For scale, a personal UpToDate subscription from its UK store is US$539 a year (see the sidebar), and that buys point-of-care lookup rather than either of those. The point is not that the bundle is cheap — it is that the money is spread across three genuinely different reading needs rather than paying a premium price for overlap.
 
 You do not need all three. But if you already pay for one, the honest question is not "which is best" — it is "what does the one I have leave uncovered, and what is the cheapest way to cover it." More often than not, the gap is weekly current awareness, and £20 closes it.
 
-## Sidebar: UpToDate Expert AI Is Still US/Canada-Only
+## Sidebar: UpToDate Expert AI Now Comes With the UK Plan
 
-If you are weighing these three against simply paying for UpToDate, one fact is worth holding in view.
+If you are weighing these three against simply paying for UpToDate, one fact has changed.
 
-UpToDate's Q1 2026 trading update confirmed that more than half of its US enterprise customers have taken up **UpToDate Expert AI** — the generative-AI layer that answers natural-language questions against UpToDate's content. Individual standard UpToDate pricing nudged up to around $579/year (roughly £455).
+UpToDate's UK store now lists **UpToDate Expert AI** — the generative-AI layer that answers natural-language questions against UpToDate's content — as part of the standard personal plan, at US$539 a year (checked 15 December 2026). Earlier versions of this page said UK individuals could not buy it. They now can.
 
-Expert AI remains **available to individual subscribers in the US and Canada only.** UK individuals pay the same ~£455/year for standard UpToDate **without** the Expert AI layer. In plain terms: UK doctors are paying premium money for a more limited product than US doctors get for the same outlay. UpToDate is an excellent point-of-care reference, and most NHS trusts provide institutional access — but it is a reference you consult, not a digest that keeps you current, and the flagship AI feature is not yet yours to buy.
+That makes UpToDate a stronger point-of-care tool for a UK doctor paying personally. It does not change the job it does. UpToDate is an excellent reference, and most NHS trusts provide institutional access, so check yours before you pay. But Expert AI answers the question you bring. It is a reference you consult, not a digest that keeps you current.
 
 ## Side-by-Side
 
@@ -144,7 +144,7 @@ If you want named-editor commentary across general medicine, NEJM Clinician at �
 
 What none of the premium options does well is the unglamorous weekly job: telling you what was published last week, across your whole field, in UK context, before it matters. That is the gap MCB was built to fill, at a price designed not to be a reason to skip it.
 
-If that is the gap in your current setup, [try The Monday Clinical Brief free for four weeks](/#subscribe). If it is not — if a course or a commentary track already covers what you need — that is a perfectly good answer too.
+If that is the gap in your current setup, [try The Monday Clinical Brief free for four weeks](/#subscribe). If it is not — if a course or a commentary service already covers what you need — that is a perfectly good answer too.
 
 ## Related Reading
 

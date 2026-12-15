@@ -4,7 +4,7 @@ seoTitle: "ChatGPT for Clinicians UK: Why It Is Not Available"
 metaDescription: "OpenAI launched ChatGPT for Clinicians on 23 April 2026 and excluded UK and EEA doctors. What the exclusion means, and what to use instead."
 description: "ChatGPT for Clinicians launched in April 2026 but explicitly excludes the UK and EEA. Here's what it does, why UK doctors are locked out, and what's actually available."
 date: 2026-05-13
-updated: 2026-06-30
+updated: 2026-12-15
 cluster: "Medical Journal Digest"
 schemaType: "MedicalWebPage"
 pillar: false
@@ -41,7 +41,7 @@ The EU AI Act classifies certain clinical AI tools as high-risk systems, with co
 
 The US is one of those markets. The UK currently is not.
 
-This is the same logic that drove OpenEvidence's withdrawal. It is also the reason that UpToDate Pro Plus AI — launched with much fanfare in early 2026 — remains US and Canada only.
+This is the same logic that drove OpenEvidence's withdrawal.
 
 UK doctors are not being forgotten. They are being deliberately excluded while the regulatory picture clears.
 

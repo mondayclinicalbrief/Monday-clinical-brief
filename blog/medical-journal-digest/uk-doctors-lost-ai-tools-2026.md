@@ -4,7 +4,7 @@ seoTitle: "UK Doctors' AI Tools 2026: Withdrawn and Restricted"
 metaDescription: "UK clinicians lost OpenEvidence and ChatGPT for Clinicians in 2026, and Heidi Evidence pulled back to out-of-session use. What still works."
 description: "OpenEvidence withdrew. ChatGPT for Clinicians launched with the UK excluded. Heidi Evidence restricted its in-session use. Three credible AI tools pulled back from UK point-of-care use in six weeks. Here's the pattern — and the two-tool setup we recommend instead."
 date: 2026-05-25
-updated: 2026-12-11
+updated: 2026-12-15
 cluster: "Medical Journal Digest"
 schemaType: "MedicalWebPage"
 pillar: false
@@ -16,7 +16,7 @@ faqs:
   - question: "What can UK NHS clinicians use for clinical Q&A instead?"
     answer: "It depends on your access. Standard UpToDate, often provided through NHS institutional access, and BMJ Best Practice remain the established references. Heidi Evidence can be used outside a session, though not on an NHS UK account. Other AI query tools are reachable from the UK and differ on regulatory status, sources and cost — our OpenEvidence alternatives page compares them side by side. Heidi Scribe (the clinical documentation product, separately MHRA-cleared) remains fully available — it is unaffected by the Heidi Evidence in-session restriction."
   - question: "What about UpToDate Expert AI for UK clinicians?"
-    answer: "UpToDate Expert AI is currently available only in the US and Canada for individual subscriptions, with limited Enterprise Edition availability elsewhere. UK individual subscribers cannot use Expert AI. Standard UpToDate remains available and is widely provided to NHS clinicians through institutional access."
+    answer: "UpToDate's UK store now lists Expert AI as part of the standard personal plan, at US$539 a year (checked 15 December 2026). When we first wrote this page, a UK individual could not buy it. Standard UpToDate is also widely provided to NHS clinicians through institutional access."
   - question: "How long is the UK regulatory pause likely to last?"
     answer: "The pull-tool exclusions will probably ease as the UK regulatory framework lands later in 2026. The MHRA Medical Devices (Amendment) Regulations consultation closes 19 June 2026. The International Reliance Framework is planned for Autumn 2026. The National Commission on AI in Healthcare report is due later in the year. Realistic best case: a clearer regulatory pathway by Q1 2027. Worst case: longer."
   - question: "Is The Monday Clinical Brief affected by these withdrawals?"
@@ -87,9 +87,9 @@ Whichever you use, check two things before you rely on it in a consultation: tha
 
 If you have been using **Heidi Scribe** (separate from Heidi Evidence), you keep it. Heidi Scribe is independently MHRA-cleared and is unaffected by the Heidi Evidence in-session restriction. The two products share a brand and a parent company; they have different regulatory statuses and different UK availability.
 
-### For point-of-care reference: UpToDate (standard)
+### For point-of-care reference: UpToDate
 
-**Standard UpToDate** remains available to UK clinicians and is widely provided through NHS institutional access. UpToDate's new **Expert AI** tier — the natural-language Q&A layer — is currently restricted to the US and Canada for individual subscribers, with limited Enterprise Edition availability elsewhere. UK individuals cannot use Expert AI. The standard product is unaffected.
+**Standard UpToDate** remains available to UK clinicians and is widely provided through NHS institutional access. Its **Expert AI** layer, the natural-language Q&A tool, is now on sale to UK individuals too: UpToDate's UK store lists it as part of the standard personal plan (checked 15 December 2026). That makes UpToDate one AI tool that has opened up to the UK rather than pulled back.
 
 ### For staying current with the medical literature: a weekly digest
 

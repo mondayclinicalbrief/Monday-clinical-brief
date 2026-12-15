@@ -4,7 +4,7 @@ seoTitle: "Best Medical Journal Digests for UK Doctors (2026)"
 metaDescription: "Compare the best medical journal digests for UK doctors on coverage, CPD and price — the top 5 journals across 31 specialties from £20/year."
 description: "A head-to-head comparison of journal digest services available to UK doctors — features, pricing, CPD integration, and specialty coverage."
 date: 2026-04-14
-updated: 2026-12-01
+updated: 2026-12-15
 cluster: "Medical Journal Digest"
 schemaType: "MedicalWebPage"
 pillar: false
@@ -12,13 +12,13 @@ faqs:
   - question: "What is the best medical journal digest service for UK doctors?"
     answer: "There is no single best service for everyone. For passive, UK-focused weekly reading, The Monday Clinical Brief suits most clinicians. For a searchable reference tool, UpToDate and BMJ Best Practice lead. For free, tightly filtered evidence alerts, Evidence Alerts works well. The right choice depends on whether you want to stay current or look things up, and on your budget."
   - question: "Are there any free medical journal digest services?"
-    answer: "Yes. MediSum is a free weekly email digest, open now in eleven specialties, Evidence Alerts is a free, quality-filtered alerting service, and The Monday Clinical Brief offers a free four-week trial, which you can cancel any time before it renews. Many NHS clinicians also reach UpToDate and BMJ Best Practice at no personal cost through an NHS trust or institutional subscription."
+    answer: "Yes. MediSum is a free weekly email digest, open now in eleven specialties, and Evidence Alerts is a free, quality-filtered alerting service. Two newer free options: MedLit AI Digest, a weekly PubMed digest in free beta, built by an NHS consultant, that picks papers to match interests you describe; and CInterval, which runs free sites in six specialties, including endocrinology, nephrology and neurology, with AI-written briefs from selected journals and a weekly update. The Monday Clinical Brief offers a free four-week trial, which you can cancel any time before it renews. Many NHS clinicians also reach UpToDate and BMJ Best Practice at no personal cost through an NHS trust or institutional subscription."
   - question: "Is Medscape AI a free alternative to a paid journal digest?"
     answer: "Not really — it solves a different problem. Medscape AI is free to Medscape members and answers clinical questions you put to it, but it does not push you what is new in your specialty, so it cannot do a digest's job. It also holds no UK regulatory status: it is not UKCA-marked, not MHRA-registered, and has not been assessed against DTAC, and its parent WebMD is advertising-funded. If your problem is keeping up rather than looking up, a digest is the tool that fits — Evidence Alerts is free, and The Monday Clinical Brief offers a free four-week trial."
   - question: "Which journal digest services count towards CPD or revalidation?"
     answer: "BMJ Best Practice has the strongest formal, accredited CPD modules. The Monday Clinical Brief is not an accredited provider, but each issue is structured so you can log your reading and reflections for appraisal, via the free MCB CPD Tracker or your own portfolio. UpToDate, DynaMed and NEJM Clinician offer limited CPD integration for UK revalidation."
   - question: "How much do medical journal digest services cost in the UK?"
-    answer: "Prices range from free to over £400 a year. The Monday Clinical Brief starts at £20/year for individuals. Evidence Alerts and MediSum are free, NEJM Clinician is £75/year, DynaMed from £150/year, BMJ Best Practice £200–500/year, and UpToDate from around £440/year for individual access."
+    answer: "Prices range from free to over £400 a year. The Monday Clinical Brief starts at £20/year for individuals. Evidence Alerts and MediSum are free, NEJM Clinician is £75/year and BMJ Best Practice £200–500/year. DynaMed (US$399/year) and UpToDate (US$539/year) price individual plans in US dollars (checked 15 December 2026)."
   - question: "Is a journal digest different from UpToDate or BMJ Best Practice?"
     answer: "Yes. A digest pushes you a short, regular summary of new research so you stay current without searching. UpToDate and BMJ Best Practice are point-of-care reference tools you query when you need an answer about a specific condition. Many UK doctors use both: institutional reference access plus a weekly digest."
 ---
@@ -116,7 +116,7 @@ Pricing ranges from free to several hundred pounds annually. Consider both the d
 - Pricing typically requires institutional subscription
 - Less real-time; updates less frequent than pure digest services
 
-**Pricing:** From £150/year (individual); often institutional via NHS purchasing agreements
+**Pricing:** US$399/year for individuals, priced in US dollars, with a 14-day free trial (checked 15 December 2026). Its AI layer, Dyna AI, is sold to individual subscribers in the USA only. Often institutional via NHS purchasing agreements.
 
 **CPD Support:** Limited; not designed primarily as a CPD tool
 
@@ -139,7 +139,7 @@ Pricing ranges from free to several hundred pounds annually. Consider both the d
 - Can be overwhelming in depth; overkill for quick updates
 - Interface not optimised for mobile or quick reads
 
-**Pricing:** From £440/year for individual access (widely available free via NHS trusts). Note: UpToDate Pro Plus AI — the generative AI layer — is currently US and Canada only; UK individual subscribers do not have access.
+**Pricing:** US$539/year for individual access from the UK store, priced in US dollars, and widely available free via NHS trusts. The UK personal plan now includes Expert AI, UpToDate's generative AI layer (checked 15 December 2026).
 
 **CPD Support:** Limited in formal CPD integration
 
@@ -263,6 +263,28 @@ The difference from The Monday Clinical Brief is who pays and what you see. MCB 
 
 ---
 
+### MedLit AI Digest
+
+**What is it?** A weekly PubMed digest, in free beta, built by an NHS consultant transplant surgeon who is not named on the site. You describe your interests in your own words. Each week it searches PubMed, scores each paper from 0 to 100 for how well it matches, and sends AI-written summaries of the highest-scoring ones.
+
+**Strengths:**
+- Free while in beta
+- Built in the NHS, for NHS consultants, surgeons and researchers
+- Follows interests that cross specialties and methods, which a single journal's alert cannot
+
+**Limitations:**
+- In beta, with no price stated for afterwards
+- You see the papers it scores highest, not every paper from a fixed list of journals
+- No named founder, and no CPD support stated
+
+**Pricing:** Free (beta)
+
+**CPD Support:** None stated
+
+The difference from The Monday Clinical Brief is how papers are chosen. MedLit sends the papers that score best against what you describe. We send every new paper from five named journals in your specialty, so nothing from those journals depends on a score.
+
+---
+
 ### Medscape AI
 
 **What is it?** A generative clinical reference launched in November 2025 and free to Medscape's 13 million-plus registered members. It answers clinical questions in natural language, personalises to your specialty, and traces its answers back to sources. Medscape added AI Search in August 2026 — a chat-based layer drawing on 6,000-plus physician-reviewed articles, launched US-first. Like ClinicalKey AI and UpToDate, it is a look-up tool rather than a digest — it is here because it is the free option UK clinicians are most likely to meet, not because it keeps you current.
@@ -291,14 +313,15 @@ The difference from The Monday Clinical Brief is who pays and what you see. MCB 
 |---------|-----------------|-----------|------------|-------|
 | **The Monday Clinical Brief** | Top 5 journals × 31 specialties (155) | Weekly | Easy to log | From £20/year |
 | **BMJ Best Practice** | BMJ journals + integrated guidelines | Daily updates | Yes | £200–500/year |
-| **DynaMed** | 500+ journals (summarised) | Continuous updates | Limited | From £150/year |
-| **UpToDate** | 500+ journals (summarised) | Continuous updates | Limited | From £440/year |
+| **DynaMed** | 500+ journals (summarised) | Continuous updates | Limited | US$399/year |
+| **UpToDate** | 500+ journals (summarised) | Continuous updates | Limited | US$539/year |
 | **ClinicalKey AI** | Elsevier books + journals + AI search | On-demand (look-up) | Limited | Individual (free trial); ~US$349/yr |
 | **NEJM Clinician** | Major journals (expert picks) | Weekly | Minimal | ~£75/year |
 | **Evidence Alerts** | 90 journals, rated for quality and relevance | Email alerts (frequency not stated) | Not stated | Free |
 | **Medscape AI** | General medical literature via AI look-up | On-demand (look-up) | Minimal | Free (ad-funded) |
 | **MediSummary** | Ranked selection across 70+ specialties | Weekly (company claim; unconfirmed) | Not stated | ~US$197/year |
 | **MediSum** | PubMed studies picked for your subspecialties (11 specialties; more on a waitlist) | Weekly (Monday email) | Not stated | Free |
+| **MedLit AI Digest** | PubMed papers scored against interests you describe | Weekly | Not stated | Free (beta) |
 
 ## How to Choose the Right Service for You
 
