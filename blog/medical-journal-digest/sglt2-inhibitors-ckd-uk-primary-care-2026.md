@@ -1,16 +1,16 @@
 ---
 title: "SGLT2 Inhibitors for CKD in UK Primary Care 2026: What NICE TA1075 Means in Practice"
 seoTitle: "SGLT2 for CKD UK 2026: Dapagliflozin (TA1075)"
-metaDescription: "NICE TA1075 made dapagliflozin an option for CKD — including without type 2 diabetes. Who is eligible by eGFR and uACR, and the ACEi/ARB add-on rule."
-description: "TA1075 expanded dapagliflozin for CKD to adults without type 2 diabetes, and prescribing SGLT2 inhibitors for kidney protection is now largely a primary-care job. A practical guide for UK clinicians — eligibility, the standard-care add-on rule, the early eGFR dip, cautions, and the register review that finds eligible patients."
+metaDescription: "NICE TA1075 gave dapagliflozin for CKD the same eGFR 20 to 90 bands as empagliflozin. Who is eligible by eGFR and uACR, and the ACEi/ARB add-on rule."
+description: "TA1075 gave dapagliflozin for CKD the same recommendation as empagliflozin, and prescribing SGLT2 inhibitors for kidney protection is now largely a primary-care job. A practical guide for UK clinicians — eligibility, the standard-care add-on rule, the early eGFR dip, cautions, and the register review that finds eligible patients."
 date: 2026-06-16
-updated: 2026-10-27
+updated: 2026-12-15
 cluster: "Medical Journal Digest"
 schemaType: "MedicalWebPage"
 pillar: false
 faqs:
   - question: "Can dapagliflozin be prescribed for CKD in people without type 2 diabetes?"
-    answer: "Yes. NICE technology appraisal TA1075 (July 2025) recommends dapagliflozin as an option for chronic kidney disease in adults, including those without type 2 diabetes, when added to optimised standard care. This was the key expansion over the earlier TA775 appraisal. Eligibility is defined by eGFR and urine albumin-to-creatinine ratio rather than by diabetes status, so a substantial group of non-diabetic CKD patients on the primary-care register now qualify."
+    answer: "Yes. NICE technology appraisal TA1075 (July 2025) recommends dapagliflozin as an option for chronic kidney disease in adults, with or without type 2 diabetes, when added to optimised standard care. This was already true under the earlier appraisal, TA775, for people with a urine albumin-to-creatinine ratio (uACR) of 22.6 mg/mmol or more. What TA1075 added is that, with an eGFR of 20 to less than 45, no uACR or diabetes criterion applies, so people without diabetes and with little or no albuminuria now qualify in that band. With an eGFR of 45 to 90, someone without diabetes still needs a uACR of 22.6 mg/mmol or more."
   - question: "Who is eligible for dapagliflozin in CKD by eGFR and uACR?"
     answer: "Under TA1075, dapagliflozin is an option for adults with an eGFR of 20 to less than 45 ml/min/1.73m² with no further criteria, or an eGFR of 45 to 90 ml/min/1.73m² with either a urine albumin-to-creatinine ratio of 22.6 mg/mmol or more, or type 2 diabetes. It is added on top of the highest tolerated licensed dose of an ACE inhibitor or ARB, unless those are contraindicated. The NICE guidance and the BNF entry are the authoritative references for the exact thresholds and licensing."
   - question: "Should SGLT2 inhibitors for CKD be started in primary care or by a specialist?"
@@ -33,7 +33,7 @@ faqs:
     answer: "It blocks glucose and sodium reabsorption in the proximal tubule. More sodium chloride then reaches the macula densa, which increases tubuloglomerular feedback and lowers the pressure inside the glomerulus. That haemodynamic change is also why eGFR dips when treatment starts. The kidney benefit goes beyond glucose lowering: DAPA-CKD showed it in people with and without type 2 diabetes."
 ---
 
-One change has quietly widened the SGLT2 story well beyond diabetes. In July 2025, NICE technology appraisal TA1075 recommended dapagliflozin for chronic kidney disease in adults — including those without type 2 diabetes — replacing the narrower TA775. The drug class that moved to first-line for diabetes is now a kidney-protection therapy for a much larger population, and most of those patients sit on a primary-care CKD register.
+One change has quietly widened the SGLT2 story well beyond diabetes. In July 2025, NICE technology appraisal TA1075 replaced the narrower TA775 and gave dapagliflozin for chronic kidney disease the same recommendation as empagliflozin, including for people without diabetes and with little or no albuminuria, if their eGFR is 20 to less than 45. The drug class that NICE has moved into first-line treatment for type 2 diabetes, alongside metformin, is now a kidney-protection therapy for a much larger population, and most of those patients sit on a primary-care CKD register.
 
 This post is the practical UK primary-care picture: who is now eligible, what dapagliflozin is added to, the eGFR dip that catches clinicians out, the thresholds for starting and stopping, what to monitor, and how to find the patients who qualify but are not yet treated. It is written for UK GPs, GP registrars, GP pharmacists, advanced clinical practitioners, and trainees. The NICE guidance and the BNF entry for each agent remain the authoritative references; this post summarises and links, it does not substitute for clinical judgement.
 
@@ -41,9 +41,9 @@ For the diabetes side of the same drug class, see our companion guide on [SGLT2 
 
 ## What changed in 2025
 
-**Dapagliflozin for CKD now includes people without diabetes.** [NICE TA1075](https://www.nice.org.uk/guidance/ta1075), published 2 July 2025, recommends dapagliflozin as an option for chronic kidney disease in adults, added to optimised standard care. The earlier appraisal, TA775, was more restrictive. The headline of the update is that eligibility is defined by kidney function and albuminuria — not by whether the patient has type 2 diabetes.
+**Dapagliflozin for CKD now matches empagliflozin.** [NICE TA1075](https://www.nice.org.uk/guidance/ta1075), published 2 July 2025, recommends dapagliflozin as an option for chronic kidney disease in adults, added to optimised standard care. It replaced TA775, which rested mainly on the DAPA-CKD trial. People without diabetes could already have dapagliflozin under TA775 if their uACR was 22.6 mg/mmol or more. NICE could not recommend it for people without diabetes and with a lower uACR, because no trial had studied them. TA1075 gives dapagliflozin the same eGFR bands as empagliflozin: from 20 to less than 45 there is no uACR or diabetes criterion, so people without diabetes and with little or no albuminuria now qualify in that band. From 45 upwards, a uACR of 22.6 mg/mmol or more, or type 2 diabetes, is still needed.
 
-**Empagliflozin is already recommended for CKD too.** Empagliflozin was recommended for chronic kidney disease under [NICE TA942](https://www.nice.org.uk/guidance/ta942) in 2023. Where both agents are suitable for a patient, NICE advises using the least expensive. For most practices, local-formulary preference settles the choice.
+**Empagliflozin is already recommended for CKD too.** Empagliflozin was recommended for chronic kidney disease under [NICE TA942](https://www.nice.org.uk/guidance/ta942) in December 2023. Where both agents are suitable for a patient, NICE advises using the least expensive. For most practices, local-formulary preference settles the choice.
 
 Neither appraisal changes the foundations of CKD care. Blood-pressure control, RAAS blockade, cardiovascular risk management, and the usual lifestyle advice still come first. What has changed is that an SGLT2 inhibitor now sits alongside them as a routine part of slowing progression — for a wider group than before.
 
@@ -56,7 +56,7 @@ TA1075 defines eligibility by two simple bands. Dapagliflozin is an option for a
 
 In both cases the drug is added to the highest tolerated licensed dose of an ACE inhibitor or ARB, unless those are contraindicated.
 
-The practical consequence is worth stating plainly. In the higher eGFR band, **uACR is the gatekeeper** — and it is the test most often missing. A patient with an eGFR of 60 and no recorded uACR is invisible to this pathway, not because they do not qualify but because nobody has measured the one value that decides it. The single highest-yield action on a CKD register is often not a prescribing decision at all; it is sending the urine.
+The practical consequence is worth stating plainly. In the higher eGFR band, for anyone without type 2 diabetes, **uACR is the gatekeeper** — and it is the test most often missing. A patient without diabetes, with an eGFR of 60 and no recorded uACR, is invisible to this pathway, not because they do not qualify but because nobody has measured the one value that decides it. The single highest-yield action on a CKD register is often not a prescribing decision at all; it is sending the urine.
 
 ## Why this is a primary-care job
 
